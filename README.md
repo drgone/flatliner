@@ -4,6 +4,10 @@
 
 ![Assembled Flatliner board](renders/assembled-iso.png)
 
+| Top | Bottom |
+|---|---|
+| ![Flatliner Rev 8.3 PCB top](renders/pcb-top.png) | ![Flatliner Rev 8.3 PCB bottom](renders/pcb-bottom.png) |
+
 **Status:** Rev 8.3 is not built or tested yet. All figures here are calculated, not measured.
 
 ## Safety
