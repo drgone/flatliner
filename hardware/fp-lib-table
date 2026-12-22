@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ltc4368")(type "KiCad")(uri "${KIPRJMOD}/ltc4368.pretty")(options "")(descr "Project footprints"))
+)

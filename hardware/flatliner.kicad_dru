@@ -1,0 +1,17 @@
+(version 1)
+
+# Rev 8.3: 2-layer 1oz FR4 (0.15 mm / 6 mil min clearance & track, above JLCPCB/PCBWay 0.127 mm 1oz standard).
+# Rev 8.3 limits follow PCBWay's capabilities page: via annular ring >= 0.15 mm (via >= 0.60 mm on a 0.30 mm hole),
+# silkscreen to pad >= 0.15 mm (project min_silk_clearance). Silkscreen stroke width >= 0.15 mm is checked by scripts/check_board.py.
+# U1 uses MSOP-10_3x3mm_P0.5mm_MaskWeb (0.28 mm pads on 0.50 mm pitch -> 0.22 mm gap, 0.12 mm green solder mask web).
+# U5 uses TI_WSON-12_DRR_3x3mm (0.25 mm pads on 0.50 mm pitch -> 0.25 mm gap, 0.15 mm green solder mask web).
+
+(rule "Rev 8.3 via annular ring >= 0.15 mm"
+	(condition "A.Type == 'Via'")
+	(constraint annular_width (min 0.15mm))
+)
+
+(rule "Rev 8.3 via diameter >= 0.60 mm"
+	(condition "A.Type == 'Via'")
+	(constraint via_diameter (min 0.6mm))
+)
