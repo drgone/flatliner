@@ -1,4 +1,4 @@
-# Flatliner: LTC4368-1 1S-4S LiPo cutoff board (Rev 8.3)
+# Flatliner: LTC4368-1 1S-4S LiPo cutoff board (Rev 8.4)
 
 **Flatliner** protects a 1S to 4S LiPo pack. The Analog Devices LTC4368-1 disconnects the pack on undervoltage, overvoltage, overcurrent or reverse polarity. It supplies VBAT, 5 V, 12 V, 9 V and 3.3 V to your devices.
 
@@ -6,9 +6,9 @@
 
 | Top | Bottom |
 |---|---|
-| ![Flatliner Rev 8.3 PCB top](renders/pcb-top.png) | ![Flatliner Rev 8.3 PCB bottom](renders/pcb-bottom.png) |
+| ![Flatliner Rev 8.4 PCB top](renders/pcb-top.png) | ![Flatliner Rev 8.4 PCB bottom](renders/pcb-bottom.png) |
 
-**Status:** Rev 8.3 is not built or tested yet. All figures here are calculated, not measured.
+**Status:** Rev 8.4 is not built or tested yet. All figures here are calculated, not measured.
 
 ## Safety
 
@@ -55,14 +55,16 @@ Three top-side solder jumpers set the undervoltage cutoff (all open as manufactu
 
 ## Switch it on and off
 
-J3 (behind J1, not fitted, DNP) has three pins: pin 1 (top) SENSE, pin 2 ON/OFF, pin 3 GND. JPOFF sets the start state when nothing is connected to ON/OFF.
+J3 (behind J1, not fitted, DNP) has four pins: pin 1 (top) SENSE, pin 2 ON/OFF, pin 3 INH, pin 4 GND. JPOFF sets the start state when nothing is connected to ON/OFF.
 
-- ON/OFF at 3.3 V or 5 V (2.4 V or more), JPOFF open or bridged: on, if UV, OV and OC allow.
+- ON/OFF at 3.3 V or 5 V (2.4 V or more), JPOFF open or bridged: on, if INH is low/open and UV, OV and OC allow.
 - ON/OFF pulled to GND (0.1 V or less), JPOFF open or bridged: off.
-- Nothing connected to ON/OFF, JPOFF open (as manufactured): on.
+- Nothing connected to ON/OFF, JPOFF open (as manufactured): on (unless inhibited by INH).
 - Nothing connected to ON/OFF, JPOFF bridged: off until ON/OFF goes high.
+- **INH (pin 3, active-high inhibit, Rev 8.4):** 3.3 V–12 V (16.8 V max; `2N7002` `Vgs(max) = ±20 V`) turns the board **off** by pulling Q4's base (`ONB`) to GND via Q6 (`2N7002`) with R19 (`22k`) gate pull-down. Leaving INH open or tied to GND leaves the board behaving identically to Rev 8.3, and because Q6 pulls `ONB` rather than `SHDN`, it adds zero leakage to `SHDN` and the UV/OV dividers.
+- **One-wire daisy-chain failover:** Tie Board A's `3.3 V` (or `5 V`) output directly to Board B's `J3.3 INH` (with shared GND). Board B stays inhibited while Board A is alive and turns on automatically when Board A flatlines (UV/OV/OC cutoff). You can chain 2+ boards with no external MOSFET; output OR-ing stays on the load/harness side.
 
-UV, OV and OC always override ON/OFF.
+UV, OV and OC always override both ON/OFF and INH; INH overrides ON/OFF.
 
 ## Limits
 

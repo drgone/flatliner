@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate clean KiCad 9 project & schematic for Flatliner, the LTC4368-1 1S-4S LiPo cutoff board (Rev 8.3).
+"""Generate clean KiCad 9 project & schematic for Flatliner, the LTC4368-1 1S-4S LiPo cutoff board (Rev 8.4).
 2-layer 1oz FR4, one-sided Top SMD (+ J1 THT XT60PW-M), 74 x 35.8 mm.
 - 5V / 5A continuous: TI LMR51450SDRRR (1MHz, 3.3uH SLO0630H3R3MTT Isat=12A)
 - 12V / 9V @ 1A: TI LMR54410DBVR (1.1MHz, 10uH SWPA5040S100MT Isat=2.9A)
@@ -268,17 +268,18 @@ LIB_SYMBOLS = """	(lib_symbols
 				(pin passive line (at -3.81 -1.27 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
 			)
 		)
-		(symbol "Connector_Generic:Conn_01x03"
+		(symbol "Connector_Generic:Conn_01x04"
 			(exclude_from_sim no) (in_bom no) (on_board yes)
 			(property "Reference" "J" (at 0 5.08 0) (effects (font (size 1.27 1.27))))
-			(property "Value" "Conn_01x03" (at 0 -5.08 0) (effects (font (size 1.27 1.27))))
+			(property "Value" "Conn_01x04" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))
 			(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
 			(property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-			(symbol "Conn_01x03_0_1" (rectangle (start -1.27 3.81) (end 1.27 -3.81) (stroke (width 0.254) (type default)) (fill (type background))))
-			(symbol "Conn_01x03_1_1"
+			(symbol "Conn_01x04_0_1" (rectangle (start -1.27 3.81) (end 1.27 -6.35) (stroke (width 0.254) (type default)) (fill (type background))))
+			(symbol "Conn_01x04_1_1"
 				(pin passive line (at -3.81 2.54 0) (length 2.54) (name "1" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
 				(pin passive line (at -3.81 0 0) (length 2.54) (name "2" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
 				(pin passive line (at -3.81 -2.54 0) (length 2.54) (name "3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at -3.81 -5.08 0) (length 2.54) (name "4" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
 			)
 		)
 		(symbol "Jumper:SolderJumper_2_Open"
@@ -1259,8 +1260,8 @@ def add_text(txt, x, y, size=1.5):
     elements.append(f'\t(text "{t}" (exclude_from_sim no) (at {x} {y} 0) (effects (font (size {size} {size})) (justify left)) (uuid "{uid(f"t.{x}.{y}.{len(elements)}")}"))')
 
 # Title banner
-add_text("FLATLINER: LTC4368-1 1S-4S LIPO CUTOFF BOARD (REV 8.3) — 74 x 35.8 mm, 2-LAYER 1oz, ONE-SIDED TOP SMD", 25.4, 20.32, 2.2)
-add_text("5V 4A cont/5A pk (LMR51450) | 12V/9V 1A (LMR54410) | 3.3V 1A buck from protected battery (LMR54410) | 6.25A OC (8mOhm) | CERN-OHL-S v2 (fork of TKontu/ltc4368-2s-protector)", 25.4, 25.4, 1.3)
+add_text("FLATLINER: LTC4368-1 1S-4S LIPO CUTOFF BOARD (REV 8.4) — 74 x 35.8 mm, 2-LAYER 1oz, ONE-SIDED TOP SMD", 25.4, 20.32, 2.2)
+add_text("5V 4A cont/5A pk (LMR51450) | 12V/9V 1A (LMR54410) | 3.3V 1A buck from protected battery (LMR54410) | 6.25A OC (8mOhm) | CERN-OHL-S v2 | SRC: github.com/drgone/flatliner", 25.4, 25.4, 1.3)
 
 # --- INPUT & MAIN POWER PATH (TOP, Y=50.8) ---
 add_sym("Connector_Generic:Conn_01x02", "J1", "XT60PW-M / XT30PW-M", 35.56, 52.07, rot=180,
@@ -1418,24 +1419,35 @@ add_junc(ov_x, 113.03)
 add_wire(ov_x, 113.03, 101.6, 113.03)
 add_label("OV", 101.6, 113.03)
 
-# --- TELEMETRY / REMOTE SHDN HEADER J3 (DNP 3-PIN 2.54mm PADS) ---
-add_text("SENSE / ON-OFF HEADER (DNP: 1=SENSE 2=ON/OFF 3=GND)", 81.28, 134.62, 1.1)
+# --- TELEMETRY / REMOTE SHDN / INH HEADER J3 (DNP 4-PIN 2.54mm PADS) ---
+add_text("SENSE / ON-OFF / INH HEADER (DNP: 1=SENSE 2=ON/OFF 3=INH 4=GND)", 81.28, 134.62, 1.1)
 add_sym("Device:R", "R14", "1k 1%", 91.44, 142.24, rot=90,
         fp="Resistor_SMD:R_0603_1608Metric", mpn="0603WAF1001T5E", lcsc="C21190")
 add_label("VOUT", 85.09, 142.24)
 add_wire(85.09, 142.24, 87.63, 142.24)
 add_wire(95.25, 142.24, 104.14, 142.24)
 add_label("VOUT_TEL", 96.52, 142.24)
-add_sym("Connector_Generic:Conn_01x03", "J3", "SENSE/ON-OFF/GND (DNP)", 107.95, 144.78, rot=0,
-        fp="Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical", dnp=True, in_bom=False)
+add_sym("Connector_Generic:Conn_01x04", "J3", "SENSE/ON-OFF/INH/GND (DNP)", 107.95, 144.78, rot=0,
+        fp="Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical", dnp=True, in_bom=False)
 add_wire(99.06, 144.78, 104.14, 144.78); add_label("ON", 99.06, 144.78)
-add_wire(101.6, 147.32, 104.14, 147.32)
-add_wire(101.6, 147.32, 101.6, 152.4); next_gnd(101.6, 152.4)
+add_wire(99.06, 147.32, 104.14, 147.32); add_label("INH", 99.06, 147.32)
+add_wire(101.6, 149.86, 104.14, 149.86)
+add_wire(101.6, 149.86, 101.6, 154.94); next_gnd(101.6, 154.94)
 
 
 # --- REV 8.2 ON/OFF INPUT (J3.2 = ON) + START-OFF JUMPER JPOFF ---
-add_text("REV 8.3 ON/OFF INPUT: ON=3.3/5V -> BOARD ON; ON=GND -> BOARD OFF; ON OPEN -> JPOFF DECIDES (OPEN = START ON, BRIDGED = START OFF)", 25.4, 262.0, 1.3)
-add_text("Q5 ONLY PULLS SHDN LOW. UV / OV / OC STILL OVERRIDE. D3 CLAMPS REVERSE BATTERY; D4 CLAMPS Q5 GATE.", 25.4, 264.54, 1.1)
+add_text("REV 8.4 ON/OFF + INH: ON=3.3/5V->ON, GND->OFF, OPEN->JPOFF; INH (J3.3): 3.3-12V (16.8V MAX)->OFF (PULLS ONB LOW), OPEN/GND->NORMAL", 25.4, 262.0, 1.2)
+add_text("Q5 ONLY PULLS SHDN LOW (Q6 PULLS ONB LOW -> ZERO SHDN LEAKAGE). UV/OV/OC STILL OVERRIDE. D3 CLAMPS REV BATT; D4 CLAMPS Q5 GATE.", 25.4, 264.54, 1.1)
+# Rev 8.4 active-high INH input: R19 22k gate pull-down + Q6 2N7002 pulling ONB (Q4 base) low
+add_label("INH", 30.48, 245.11)
+add_wire(30.48, 245.11, 58.42, 245.11)
+add_junc(45.72, 245.11)
+add_wire(45.72, 245.11, 45.72, 247.65)
+add_sym("Device:R", "R19", "22k", 45.72, 251.46, rot=0, fp="Resistor_SMD:R_0603_1608Metric", mpn="0603WAF2202T5E", lcsc="C31850")
+add_wire(45.72, 255.27, 45.72, 257.81); next_gnd(45.72, 257.81)
+add_sym("Transistor_FET:Q_NMOS_GSD", "Q6", "2N7002", 63.50, 245.11, fp="Package_TO_SOT_SMD:SOT-23", mpn="2N7002", lcsc="C8545")
+add_wire(66.04, 250.19, 66.04, 254.00); next_gnd(66.04, 254.00)
+add_wire(66.04, 240.03, 66.04, 223.52)
 # ON input, D3 clamp, R16
 add_label("ON", 30.48, 223.52)
 add_wire(30.48, 223.52, 50.8, 223.52)
@@ -1682,7 +1694,7 @@ sch_text = f"""(kicad_sch
 	(uuid "{root_uuid}")
 	(paper "A2")
 	(title_block
-		(title "Flatliner: LTC4368-1 1S-4S LiPo Cutoff Board (Rev 8.3)")
+		(title "Flatliner: LTC4368-1 1S-4S LiPo Cutoff Board (Rev 8.4)")
 		(date "2026-12-21")
 		(rev "8.3")
 		(comment 1 "74x35.8mm 2-layer 1oz, One-Sided Top SMD, CERN-OHL-S v2")

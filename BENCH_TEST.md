@@ -1,4 +1,4 @@
-# Pre-Shipment Bench-Test Checklist (Rev 8.3)
+# Pre-Shipment Bench-Test Checklist (Rev 8.4)
 
 Every assembled board **must pass all steps below** before being used on a LiPo pack, given away, or sold. Record serial/lot number, measured values, and Pass/Fail for each unit.
 
@@ -35,7 +35,8 @@ Every assembled board **must pass all steps below** before being used on a LiPo 
 - [ ] **UV hysteresis / recovery**: Ramp `VIN` back up. Verify `VBAT` turns back ON above **~13.8–14.3 V**.
 - [ ] **Overvoltage (OV) cutoff**: Ramp `VIN` up from 15.0 V toward 18.5 V (100 mA limit). Verify `VBAT` turns OFF between **16.95 V and 18.20 V** (nom 17.57 V). Return to 15.0 V and confirm clean recovery.
 - [ ] **Reverse-polarity protection** *(first article per lot, 100 mA limit)*: Briefly apply **−12.0 V** to `J1`. Verify input current **< 2.5 mA** (LTC4368 reverse `IVIN(R)` spec) and `VBAT` **0.0 V**. Restore normal polarity and verify recovery.
-- [ ] **ON input** *(if J3 is fitted; J3 is the vertical header directly behind J1; its pins are labelled SENSE / ON/OFF / GND; pin 2 ON/OFF is not SHDN)*: With JPOFF open and ON unconnected, verify VBAT is ON at 15.0 V. Pull J3 pin 2 to pin 3 (GND) and verify VBAT turns OFF. Apply 3.3 V (then 5 V) from a separate supply that shares GND, and verify VBAT turns ON. Measure the ON/OFF pin with nothing connected: it should be below about 0.7 V, never near VIN. Measure SENSE (pin 1): it should read the protected battery voltage (about 15.0 V here), so do not connect it to a 3.3 V input.
+- [ ] **ON/OFF input** *(if J3 is fitted; J3 is the 4-pin vertical header directly behind J1; its pins are labelled SENSE / ON/OFF / INH / GND; pin 2 ON/OFF is not SHDN)*: With JPOFF open and ON/OFF + INH unconnected, verify VBAT is ON at 15.0 V. Pull J3 pin 2 (ON/OFF) to pin 4 (GND) and verify VBAT turns OFF. Apply 3.3 V (then 5 V) from a separate supply that shares GND to pin 2, and verify VBAT turns ON. Measure the ON/OFF pin with nothing connected: it should be below about 0.7 V, never near VIN. Measure SENSE (pin 1): it should read the protected battery voltage (about 15.0 V here), so do not connect it to a 3.3 V input.
+- [ ] **INH input (Rev 8.4, J3 pin 3)** *(with shared GND on J3 pin 4)*: With JPOFF open and J3.3 (INH) open, verify VBAT is ON at 15.0 V; tie J3.3 to J3.4 (GND) and verify VBAT stays ON. Apply 3.3 V (then 5.0 V, then 12.0 V) to J3.3 (INH) and verify VBAT and all buck rails turn OFF (INH current ~150 uA at 3.3 V, ~227 uA at 5.0 V). Remove 3.3 V from J3.3 and verify VBAT turns back ON. *(Optional daisy-chain check: wire Board A's 3.3 V output to Board B's J3.3 INH with shared GND; verify Board B stays OFF while Board A is active and turns ON automatically when Board A trips UV cutoff.)*
 - [ ] **Start-state jumper**: Bridge JPOFF, power up with ON unconnected, and verify the board stays OFF. Apply 3.3 V to ON and verify it turns ON. Remove the 3.3 V and verify it turns OFF again.
 - [ ] **UV still overrides ON**: With ON held at 3.3 V, ramp VIN below the UV cutoff and verify VBAT turns OFF.
 

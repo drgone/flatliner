@@ -1,4 +1,4 @@
-# Design notes (Rev 8.3)
+# Design notes (Rev 8.4)
 
 For anyone who changes the design. All figures are calculated or simulated, not measured. The scripts [scripts/calc_dividers.py](../scripts/calc_dividers.py) and [scripts/calc_onoff.py](../scripts/calc_onoff.py) repeat these calculations.
 
@@ -30,6 +30,7 @@ R7 sits above every jumper tap, so a bridged jumper cannot short VIN to GND. The
 - U5 LMR51450SDRRR (5 V): feedback R50 33k / R51 6.2k, L4 3.3 µH.
 - U2-U4 LMR54410DBVR: 12 V feedback R20 51k / R21 3.6k, 9 V R30 51k / R31 4.99k, 3.3 V R40 69.8k / R41 22k (3.338 V nominal, 3.198-3.518 V worst case). L1-L3 10 µH. U4 runs from protected VBAT.
 - ON/OFF: R15 (2M) turns Q4 (MMBT3904) on through R16 (22k). JPOFF and R17 (22k) turn Q4 off. Q4 drives Q5 (2N7002), which only pulls SHDN low. D3 (1N4148WS) clamps ON/OFF on reverse battery. D4 (MM3Z12V) clamps the Q5 gate.
+- INH (Rev 8.4, J3.3): Q6 (2N7002, C8545) with R19 (22k, C31850) gate pull-down pulls Q4's base (`ONB`) to GND when driven high (3.3–12 V recommended, 16.8 V max within ±20 V Vgs rating), adding zero leakage to `SHDN`. Verified in ngspice across 1S–4S (3.4–16.8 V) and 25–85 °C: open/GND INH keeps Q4 solidly on (`V(qg) <= 14.3 mV`, `V(shdn) = VIN`), and worst-case `Vgs(th) = 2.5 V` at 3.198 V (low 3.3 V rail) pulls `V(onb) <= 2.0 mV` and `V(shdn) <= 0.06 mV` even while overriding `ON = 5.0 V`. Reuses two existing BOM parts (75 fitted parts total; 75 x 8 = 600).
 
 ## Thermal and current basis
 

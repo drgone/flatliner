@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the PCBWay turnkey BOM and centroid files for Rev 8.3 from the exported BOM/CPL.
+"""Build the PCBWay turnkey BOM and centroid files for Rev 8.4 from the exported BOM/CPL.
 
 Column layout follows PCBWay's assembly file requirements page
 (https://www.pcbway.com/assembly-file-requirements.html) and PCBWay's sample BOM:
@@ -40,13 +40,13 @@ for i, b in enumerate(bom, 1):
         mfr, mpn = b['Manufacturer'], b['MPN']
     rows.append([i, b['Designator'], b['Qty'], mfr, mpn, desc, b['Footprint'], typ, '; '.join(note)])
 
-with open(os.path.join(OUT, 'flatliner-rev8.3-pcbway-bom.csv'), 'w', newline='') as f:
+with open(os.path.join(OUT, 'flatliner-rev8.4-pcbway-bom.csv'), 'w', newline='') as f:
     w = csv.writer(f)
     w.writerow(['Item #', 'Designator', 'Qty', 'Manufacturer', 'Mfg Part #', 'Description / Value', 'Package/Footprint', 'Type', 'Your Instructions / Notes'])
     w.writerows(rows)
 
 cpl = list(csv.DictReader(open(os.path.join(MFG, 'flatliner-cpl.csv'))))
-with open(os.path.join(OUT, 'flatliner-rev8.3-pcbway-cpl.csv'), 'w', newline='') as f:
+with open(os.path.join(OUT, 'flatliner-rev8.4-pcbway-cpl.csv'), 'w', newline='') as f:
     w = csv.writer(f)
     w.writerow(['Designator', 'Mid X', 'Mid Y', 'Layer', 'Rotation'])
     for c in cpl:

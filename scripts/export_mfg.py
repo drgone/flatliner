@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export and cross-verify Rev 8.3 manufacturing outputs (2-layer 1oz Gerbers + separate PTH/NPTH Drills, live-verified BOM, Top-only SMD CPL)."""
+"""Export and cross-verify Rev 8.4 manufacturing outputs (2-layer 1oz Gerbers + separate PTH/NPTH Drills, live-verified BOM, Top-only SMD CPL)."""
 import csv, os, shutil, subprocess, tempfile, zipfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -63,7 +63,7 @@ with open(cpl_path, "w", newline="") as f:
     w.writerows(cpl_rows)
 print(f"Wrote {cpl_path}: {len(cpl_rows)} Top SMD parts (0 Bottom SMD)")
 
-# 3. Write Rev 8.3 BOM (LCSC part pages and DigiKey checked 2026-12-22; stock figures are from that check)
+# 3. Write Rev 8.4 BOM (LCSC part pages and DigiKey checked 2026-12-22; stock figures are from that check)
 # All 21 passive lines are JLCPCB Basic Parts ($0 extended feeder fee)!
 BOM_ROWS = [
     ("U1", "LTC4368IMS-1#PBF", "Analog Devices", "MSOP-10", "", "100V UV/OV/OC/Rev controller (-40..85C; DigiKey 505-LTC4368IMS-1#PBF-ND stk 210; LCSC C688384 is CMS-1 stk 0)", 1, "Top SMD (DigiKey/Global)"),
@@ -90,7 +90,7 @@ BOM_ROWS = [
     ("ROV2", "0603WAF7502T5E", "UNI-ROYAL", "0603", "C23242", "75k 1% 0.1W (JLCPCB Basic; LCSC stk 306,300)", 1, "Top SMD (Basic)"),
     ("R20,R30,ROV1C", "0603WAF5102T5E", "UNI-ROYAL", "0603", "C23196", "51k 1% 0.1W (JLCPCB Basic; LCSC stk 1,206,200)", 3, "Top SMD (Basic)"),
     ("R50", "0603WAF3302T5E", "UNI-ROYAL", "0603", "C4216", "33k 1% 0.1W (JLCPCB Basic; LCSC stk 917,500)", 1, "Top SMD (Basic)"),
-    ("R13,R16,R17,R41", "0603WAF2202T5E", "UNI-ROYAL", "0603", "C31850", "22k 1% 0.1W (JLCPCB Basic; LCSC stk 928,500)", 4, "Top SMD (Basic)"),
+    ("R13,R16,R17,R19,R41", "0603WAF2202T5E", "UNI-ROYAL", "0603", "C31850", "22k 1% 0.1W (JLCPCB Basic; LCSC stk 928,500)", 5, "Top SMD (Basic)"),
     ("R51", "0603WAF6201T5E", "UNI-ROYAL", "0603", "C4260", "6.2k 1% 0.1W (JLCPCB Basic; LCSC stk 172,300)", 1, "Top SMD (Basic)"),
     ("R40", "0603WAF6982T5E", "UNI-ROYAL", "0603", "C23098", "69.8k 1% 0.1W (3.3V buck top feedback resistor; JLCPCB Basic; LCSC stk 9,200)", 1, "Top SMD (Basic)"),
     ("R31", "0603WAF4991T5E", "UNI-ROYAL", "0603", "C23046", "4.99k 1% 0.1W (JLCPCB Basic; LCSC stk 826,200)", 1, "Top SMD (Basic)"),
@@ -98,10 +98,10 @@ BOM_ROWS = [
     ("R14,R52", "0603WAF1001T5E", "UNI-ROYAL", "0603", "C21190", "1k 1% 0.1W (JLCPCB Basic; LCSC stk 6,486,800)", 2, "Top SMD (Basic)"),
     ("J1", "XT60PW-M", "Amass", "THT Horizontal (Combo XT60/XT30)", "C98732", "XT60PW-M horizontal male (or XT30PW-M C431092); ONLY THT part", 1, "THT (Hand/Wave)"),
     ("Q4", "MMBT3904", "JSCJ", "SOT-23", "C20526", "NPN 40V inverter for ON input (JLCPCB Basic; LCSC stk 2,772,950)", 1, "Top SMD (Basic)"),
-    ("Q5", "2N7002", "JSCJ", "SOT-23", "C8545", "N-MOSFET 60V, pulls SHDN low only (JLCPCB Basic; LCSC stk 3,955,300)", 1, "Top SMD (Basic)"),
+    ("Q5,Q6", "2N7002", "JSCJ", "SOT-23", "C8545", "N-MOSFET 60V (Q5 pulls SHDN low; Q6 pulls Q4 base ONB low for INH; JLCPCB Basic; LCSC stk 3,955,300)", 2, "Top SMD (Basic)"),
     ("D3", "1N4148WS", "JSCJ", "SOD-323", "C2128", "Reverse-battery clamp on ON pin (JLCPCB Basic; LCSC stk 2,433,250)", 1, "Top SMD (Basic)"),
     ("D4", "MM3Z12VT1G", "onsemi", "SOD-323", "C236177", "12V zener, Q5 gate clamp (LCSC stk 26,400)", 1, "Top SMD (Extended)"),
-    ("J3", "DNP (1x3 2.54mm Header)", "Generic", "2.54mm 1x3 PTH", "", "DNP by default (plated holes for optional VOUT_TEL/ON/GND)", 0, "DNP"),
+    ("J3", "DNP (1x4 2.54mm Header)", "Generic", "2.54mm 1x4 PTH", "", "DNP by default (plated holes for optional SENSE/ON-OFF/INH/GND)", 0, "DNP"),
 ]
 
 bom_path = f"{MFG}/flatliner-bom.csv"

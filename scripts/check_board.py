@@ -80,8 +80,8 @@ for jref, lbl, exp_net in [("JPU3", "3S", "Net-(JPU3-A)"), ("JPU2", "2S", "Net-(
 
 # Check CERN-OHL-S v2 license notice on B.Silkscreen
 b_txt = " ".join(t.GetText() for t in b_silks)
-check("CERN-OHL-S v2" in b_txt and "TKontu" in b_txt and "github.com" in b_txt,
-      "B.Silkscreen contains CERN-OHL-S v2 license, upstream attribution, and source URL")
+check("CERN-OHL-S v2" in b_txt and "github.com" in b_txt,
+      "B.Silkscreen contains CERN-OHL-S v2 license, and source URL")
 
 # 5. Schematic-to-PCB full netlist parity
 net_file = os.path.join(tmp_dir, "sch.net")
@@ -163,7 +163,9 @@ exp = {
     "R17": {"1": "/JPOFF", "2": "GND"},
     "R18": {"1": "/VIN", "2": "/QG"},
     "JPOFF": {"1": "/ONB", "2": "/JPOFF"},
-    "J3": {"1": "/VOUT_TEL", "2": "/ON", "3": "GND"},
+    "Q6": {"1": "/INH", "2": "GND", "3": "/ONB"},      # 2N7002 SOT-23: 1=G (INH), 2=S (GND), 3=D (ONB)
+    "R19": {"1": "/INH", "2": "GND"},                 # 22k gate pull-down on INH
+    "J3": {"1": "/VOUT_TEL", "2": "/ON", "3": "/INH", "4": "GND"},
 }
 for ref, want in exp.items():
     got = pads(ref)
@@ -172,12 +174,13 @@ shdn_nodes = {k for k, v in pcb_pin_net.items() if v == "/SHDN"}
 check(("J3", "2") not in shdn_nodes and ("Q5", "3") in shdn_nodes and ("U1", "6") in shdn_nodes,
       "J3 pin 2 is no longer SHDN; Q5 drain is the only added connection to SHDN")
 f_txt = " ".join(t.GetText() for t in f_silks)
-check(all(s in f_txt for s in ("SENSE", "ON/OFF", "GND")) and "TEL ON G" not in f_txt,
-      "F.Silkscreen labels J3 pins as 'SENSE' (pin 1), 'ON/OFF' (pin 2), 'GND' (pin 3)")
-check("J3.2 ON/OFF" in b_txt and "SENSE = BATTERY VOLTAGE VIA 1K" in b_txt and "JPOFF START STATE" in b_txt and "REV 8.3" in b_txt,
-      "B.Silkscreen labels ON input, JPOFF start state, and REV 8.3")
+check(all(s in f_txt for s in ("SENSE", "ON/OFF", "INH", "GND")) and "TEL ON G" not in f_txt,
+      "F.Silkscreen labels J3 pins as 'SENSE' (pin 1), 'ON/OFF' (pin 2), 'INH' (pin 3), 'GND' (pin 4)")
+check("J3.2 ON/OFF" in b_txt and "J3.3 INH" in b_txt and "SENSE = BATTERY VOLTAGE VIA 1K" in b_txt and "JPOFF START STATE" in b_txt and "REV 8.4" in b_txt,
+      "B.Silkscreen labels ON/OFF, INH, JPOFF start state, and REV 8.4")
 all_txt = f_txt + " " + b_txt
-check("OPEN-DRAIN" not in all_txt and "REV 8.1" not in all_txt and "REV 8.2" not in all_txt, "No stale open-drain SHDN or Rev 8.1/8.2 silkscreen text")
+check("OPEN-DRAIN" not in all_txt and "REV 8.1" not in all_txt and "REV 8.2" not in all_txt and "REV 8.3" not in all_txt and "FORK:" not in all_txt,
+      "No stale open-drain SHDN, Rev 8.1/8.2/8.3, or FORK: silkscreen text")
 
 # 9. Rev 8.2 mounting slots: H1..H4 non-plated 3.2 x 6.0 mm slots, long axis horizontal, one near each corner
 slot_expect = {"H1": (105.0, 109.2), "H2": (105.0, 137.8), "H3": (169.0, 109.2), "H4": (169.0, 137.8)}

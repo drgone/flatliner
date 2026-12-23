@@ -38,3 +38,12 @@ for vh in (3.3, 5.0):
 print(f"  held at 0 V, VIN 18.19 V           : board feeds the pin <= {(18.19-VBE)/R15*1e6:4.1f} uA through R15")
 print(f"  battery reversed, pin driven 5 V  : ~{(5.0+VD3)/R16*1e6:5.1f} uA, limited by R16 and D3")
 print(f"  open pin, battery reversed        : D3 clamps near -{VD3:.1f} V")
+
+# Rev 8.4 INH input (J3.3 -> R19 22k pull-down + Q6 2N7002 pulling ONB low)
+R19 = 22e3
+print()
+print("Rev 8.4 INH input current & R19 power (INH driven high; Q6 pulls ONB low, zero SHDN leakage):")
+for vinh in (3.198, 3.3, 5.0, 12.0, 16.8):
+    i_inh = vinh / R19
+    p_r19 = vinh * i_inh
+    print(f"  INH {vinh:6.3f} V : I_INH = {i_inh*1e6:6.1f} uA, P(R19) = {p_r19*1e3:5.2f} mW (0603 rated 100 mW)")

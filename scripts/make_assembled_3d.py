@@ -65,6 +65,7 @@ ASSIGN = {
     'ltc4368:AMASS_XT60PW-M_XT30PW-M_Combo_Horizontal': (LIB + 'generated/AMASS_XT60PW-M_Horizontal_simplified.step', 0, 1, 0),
     # not fitted / no body: J3 header (DNP), test pads, solder jumpers, mounting holes
     'Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical': None,
+    'Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical': None,
     # silkscreen-only logo footprint, no 3D body
     'ltc4368:Flatliner_Logo': None,
 }
