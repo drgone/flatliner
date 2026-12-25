@@ -769,6 +769,17 @@
 			(uuid "cb7b6b88-3ed9-4cec-87cf-990da26243b2")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/TI_RPW0010A_VQFN-HR-10.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -13411,6 +13422,17 @@
 			(uuid "e9aa8698-601c-4338-b4ad-0c5ebda2405c")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/TI_DRL0008A_SOT-5X3.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "ORC:CAPXX_DMF4B_5R5_1F"
 		(layer "F.Cu")
@@ -13594,6 +13616,17 @@
 			(uuid "3ac8c46e-0211-423f-ac24-fd04b13f3f20")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/CAPXX_DMF4B5R5G105M3DTA0.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "ORC:CAPXX_DMF4B_5R5_1F"
 		(layer "F.Cu")
@@ -13777,6 +13810,17 @@
 			(uuid "3ac8c46e-0211-423f-ac24-fd04b13f3f20")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/CAPXX_DMF4B5R5G105M3DTA0.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LED_SMD:LED_0603_1608Metric"
 		(layer "F.Cu")
@@ -16520,6 +16564,17 @@
 			(uuid "85149e17-6315-4468-a477-74609795db88")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/TI_DRL0008A_SOT-5X3.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 		(layer "F.Cu")

@@ -28,4 +28,9 @@
 	(pad "2" smd roundrect (at -3.5 16.7) (size 2.5 3.0) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15))
 	(pad "3" smd roundrect (at 0 16.7) (size 2.5 3.0) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15))
 	(pad "1" smd roundrect (at 3.5 16.7) (size 2.5 3.0) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.15))
+	(model "${KIPRJMOD}/3dmodels/CAPXX_DMF4B5R5G105M3DTA0.wrl"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

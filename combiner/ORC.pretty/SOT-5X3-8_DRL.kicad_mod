@@ -19,4 +19,9 @@
 	(fp_circle (center -0.74 -1.30) (end -0.62 -1.30) (stroke (width 0.12) (type solid)) (fill solid) (layer "F.SilkS"))
 	(fp_line (start -0.9 -1.15) (end 0.9 -1.15) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
 	(fp_line (start -0.9 1.15) (end 0.9 1.15) (stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(model "${KIPRJMOD}/3dmodels/TI_DRL0008A_SOT-5X3.wrl"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
