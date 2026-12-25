@@ -56,7 +56,7 @@ all_1oz = len(cu_thks) == 4 and all(abs(float(x) - 0.035) < 0.002 for x in cu_th
 gate("4-layer 1oz stackup & F.Cu-only SMD", cu_count == 4 and all_1oz and len(b_smds) == 0,
      f"layers={cu_count}, cu_thks={cu_thks}, F.Cu SMDs={len(f_smds)}, B.Cu SMDs={len(b_smds)}")
 
-# --- GATE 4: Fitted placement count <= 85 (7 boards x 85 = 595 < 600 PCBWay tier) ---
+# --- GATE 4: Fitted placement count <= 92 (6 boards x 92 = 552 < 600 PCBWay tier) ---
 NON_PLACED_PREFIXES = ("H", "Z", "LOGO")
 fitted = []
 for fp in b.GetFootprints():
@@ -64,9 +64,11 @@ for fp in b.GetFootprints():
     if any(ref.startswith(p) for p in NON_PLACED_PREFIXES): continue
     if re.match(r"^J\d+$", ref): continue  # Wire pads J1-J29 (not placed)
     if fp.IsDNP(): continue  # DNP parts are not placed
+    if fp.IsExcludedFromBOM(): continue  # copper solder jumper JP7 is not a fitted part
     fitted.append(ref)
-gate("Fitted placements <= 85", len(fitted) <= 85,
-     f"{len(fitted)} fitted placements (61 SMD + {len(fitted)-61} THT; 7 boards = {7*len(fitted)} < 600)")
+smd_fitted = sum(1 for ref in fitted if (b.FindFootprintByReference(ref).GetAttributes() & pcbnew.FP_SMD))
+gate("Fitted placements <= 92", len(fitted) <= 92,
+     f"{len(fitted)} fitted placements ({smd_fitted} SMD + {len(fitted)-smd_fitted} THT; 6 boards = {6*len(fitted)} < 600)")
 
 # --- GATE 5: KiCad ERC (0 errors) ---
 erc_rpt = "/tmp/fab_gate_erc.rpt"

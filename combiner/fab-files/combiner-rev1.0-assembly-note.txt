@@ -1,10 +1,11 @@
 COMBINER REV 1.0 (for Flatliner) — assembly / fab note
 =====================================================
-Board:            94.0 mm x 80.0 mm, 4 layers, 1 oz copper all layers, FR-4
+Board:            94.0 mm x 88.0 mm, 4 layers, 1 oz copper all layers, FR-4
+Mounting holes:   4x symmetric M3 (3.2 mm NPTH) corner holes at (4.5, 4.5), (89.5, 4.5), (4.5, 83.5), (89.5, 83.5) mm (85.0 x 79.0 mm spacing)
 Finish:           lead-free HASL or ENIG
 Solder mask:      green, both sides
 Silkscreen:       white, both sides
-Assembly:         all SMD on top (F.Cu). No bottom SMD. 81 fitted placements/board (61 SMD + 20 THT).
+Assembly:         all SMD on top (F.Cu). No bottom SMD. 92 fitted placements/board (86 SMD + 6 THT; 12 THT joints/board). 6 boards = 552 placements (< 600 tier), 72 THT joints (< 100 tier). JP7 LED EN is a copper solder jumper, not a fitted part.
 
 5 V hold-up fitted (option A) + eFuse & TVS safety protection:
   C10 and C14 are both CAP-XX DMF4B5R5G105M3DTA0, fitted, in parallel on HOLD_CAP.
@@ -26,3 +27,6 @@ DNP / loose:
   SHUNT_CHAIN  Wurth 60900213621 blue 2.54 mm shunt, qty 3, loose, user fit. DNP.
   SHUNT_LATCH  Wurth 60900213521 red 2.54 mm shunt, qty 3, loose, user fit. DNP.
   Wire pads J1-J29 are solder pads for 16 AWG wire, not placed parts.
+  Mounting holes H1-H4 (3.2 mm M3 NPTH) are DNP.
+
+JP7 LED EN: normally closed solder jumper from 5V_OUT to LED_GATE, driving four 2N7002E low-side switches (Q14-Q17) with R25 (1M) pull-down. Closed as built (all 8 status LEDs enabled). Cut the bridge for dark mode (0 mA LED draw, safe on 4S LiPo with zero LED reverse-bias). Re-bridge with solder. Not a BOM part.

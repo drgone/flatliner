@@ -39,7 +39,7 @@ def step0(y):
     base = y + 120
     # combiner
     combiner(170, base+40, 4.2)
-    qty(170+98*4.2+30, base+40+80*4.2/2+16, "×1")
+    qty(170+98*4.2+30, base+40+C_H*4.2/2+16, "×1")
     # flatliner
     flatliner(760, base+120, 4.6)
     qty(760+74*4.6+25, base+120+35.8*4.6/2+16, "×3")
@@ -55,11 +55,13 @@ def step0(y):
     wire_coil(1980, base+150, 1.2)
     qty(2140, base+190, "×6")
     qty(2146, base+236, "×3", size=34)
-    # screws
-    screw(1900, base+330, 1.0)
-    screw(1970, base+330, 1.0)
-    qty(2010, base+350, "×2")
-    return base + 80*4.2 + 80
+    # screws (4x M3)
+    screw(1860, base+330, 1.0)
+    screw(1920, base+330, 1.0)
+    screw(1980, base+330, 1.0)
+    screw(2040, base+330, 1.0)
+    qty(2090, base+355, "×4")
+    return base + C_H*4.2 + 80
 
 # ---------------- step 1 ----------------
 def step1(y):
@@ -110,7 +112,7 @@ def mode_panel(x, y, w, caps, icon):
     jx = x + 40 + 98*cs + 130
     jumper_closeup(jx + 80, y + 120, 13, caps)
     icon(jx + 80, y + 420)
-    return y + 40 + 80*cs
+    return y + 40 + C_H*cs
 
 def icon_or(x, y):
     # three packs feeding together: three arrows merging into one
@@ -142,7 +144,7 @@ def icon_chain(x, y, hold=False):
 def step3(y):
     stepnum(110, y+50, 3)
     yy = y + 110
-    h = 80*5.2 + 80
+    h = C_H*5.2 + 80
     panels = [({}, icon_or), (BLUECAPS, lambda x,yy: icon_chain(x,yy,False)), (ALLCAPS, lambda x,yy: icon_chain(x,yy,True))]
     pw = W/3
     for i,(caps,ic) in enumerate(panels):
@@ -151,8 +153,8 @@ def step3(y):
         badge(x + 70, yy + 30, "ABC"[i], r=32)
         cs = 5.2
         combiner(x + 40, yy + 80, cs, caps=caps)
-        jumper_closeup(x + 110, yy + 80 + 80*cs + 70, 15, caps)
-        ic(x + 90, yy + 80 + 80*cs + 430)
+        jumper_closeup(x + 110, yy + 80 + C_H*cs + 70, 15, caps)
+        ic(x + 90, yy + 80 + C_H*cs + 430)
     return yy + h + 200
 
 def page2():

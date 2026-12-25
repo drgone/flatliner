@@ -25,7 +25,7 @@ def padpos(fps, ref, num=None):
     raise KeyError((ref, num))
 
 # COMBINER: outline 0..98 x 0..98
-C_W, C_H = 94.0, 80.0
+C_W, C_H = 94.0, 88.0
 ROWS = ["VBAT", "12V", "9V", "5V", "3V3", "GND"]
 col_refs = {"IN1": ["J1","J2","J3","J4","J5","J6"],
             "IN2": ["J7","J8","J9","J10","J11","J12"],
@@ -43,17 +43,18 @@ for ref, name in [("J28","IN1_INH"),("J13","IN2_INH"),("J20","IN3_INH"),("J27","
 CJUMP = {}
 for ref in ["JP1","JP2","JP3","JP4","JP5","JP6"]:
     CJUMP[ref] = (padpos(cfps, ref, "1"), padpos(cfps, ref, "2"))
-CHOLES = [(mm(cfps[r].GetPosition().x), mm(cfps[r].GetPosition().y), 2.7) for r in ("H1","H2")]
+CHOLES = [(mm(cfps[r].GetPosition().x), mm(cfps[r].GetPosition().y), 3.2) for r in ("H1","H2","H3","H4")]
 CZIP = []  # Z1-Z6 strain-relief holes removed
 # C10 and C14 are the CAP-XX DMF prismatic bodies, horizontal along the bottom strip
-CC10 = (20.5, 59.1, 30.0, 14.0)
-CC14 = (62.2, 59.1, 30.0, 14.0)
+CC10 = (20.5, 63.1, 30.0, 14.0)
+CC14 = (62.2, 63.1, 30.0, 14.0)
 CBIG = []  # big SMD parts outlines for a hint of realism
 for ref in ["D1","D2","D3","D4","D5","D6"]:
     fp = cfps[ref]; x, y = mm(fp.GetPosition().x), mm(fp.GetPosition().y)
     CBIG.append((x-3.9, y-3.6, 7.8, 7.2))
-CLED = [(mm(cfps[f"D{i}"].GetPosition().x), mm(cfps[f"D{i}"].GetPosition().y)) for i in range(7,12)]
-CSILKBOX = [(25.8,41.5,42.2,57.4)]
+CLED = [(mm(cfps[f"D{i}"].GetPosition().x), mm(cfps[f"D{i}"].GetPosition().y)) for i in list(range(7,12))+[16,17,18]]
+CJP7 = (mm(cfps["JP7"].GetPosition().x), mm(cfps["JP7"].GetPosition().y))
+CSILKBOX = [(25.8,45.5,42.2,61.4)]
 
 # FLATLINER: outline x 100..174, y 105.6..141.4 (chamfered corners), normalize
 FX0, FY0 = 100.0, 105.6
@@ -152,6 +153,8 @@ def combiner(ox, oy, s, caps=None, labels=True, detail=True, hl=None, faint_caps
     if detail:
         for (x,y,w,h) in CBIG: rect(x,y,w,h, sw=2/s)
         for (x,y) in CLED: rect(x-0.8,y-0.4,1.6,0.8, sw=1.5/s)
+        rect(CJP7[0]-1.15, CJP7[1]-0.75, 2.3, 1.5, sw=1.5/s)
+        text(CJP7[0], CJP7[1]-1.6, "LED EN", size=1.6, anchor="middle")
     for b in CSILKBOX: rect(b[0],b[1],b[2]-b[0],b[3]-b[1], sw=1.8/s)
     # pads
     pr = 2.1
@@ -170,7 +173,7 @@ def combiner(ox, oy, s, caps=None, labels=True, detail=True, hl=None, faint_caps
             rect(x1, y-1.9, x2-x1, 3.8, sw=2.2/s, fill=BLUE if c=="blue" else RED, rx=0.5)
             # bridge line hint
     if labels:
-        # Anchors follow the 94 x 80 mm silk: left-column rails are rotated in the
+        # Anchors follow the 94 x 88 mm silk: left-column rails are rotated in the
         # strip between the board edge and the outer pads; inner-column rails sit
         # just right of the inner pads; IN1/IN2/IN3 sit above each input group.
         fs = 2.05
