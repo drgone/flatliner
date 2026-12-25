@@ -10,11 +10,11 @@ Lobetek COMBINER, REV 1.0: per-rail OR combiner for up to three Flatliner Rev 8.
 
 ## Assembly sheet
 
-IKEA-style assembly sheet: parts, power and INH wiring, jumper modes, 6-pack stacking, hot-swap, and the logic sequence for each mode.
+Illustrated assembly sheet: parts, power and INH wiring, jumper modes, 6-pack stacking, hot-swap, and the logic sequence for each mode.
 
-[![COMBINER assembly sheet, all pages](docs/assembly/combiner-ikea.png)](docs/assembly/combiner-ikea.svg)
+[![COMBINER assembly sheet, all pages](docs/assembly/combiner-assembly.png)](docs/assembly/combiner-assembly.svg)
 
-- [All pages, stacked (SVG)](docs/assembly/combiner-ikea.svg)
+- [All pages, stacked (SVG)](docs/assembly/combiner-assembly.svg)
 - [Page 1](docs/assembly/page1.png): step 0 parts, step 1 the three power-wire runs ([SVG](docs/assembly/page1.svg))
 - [Page 2](docs/assembly/page2.png): step 2 INH wires, step 3 jumper panels for modes A, B and C ([SVG](docs/assembly/page2.svg))
 - [Page 3](docs/assembly/page3.png): step 4 the 6-pack stack, step 5 hot-swap ([SVG](docs/assembly/page3.svg))

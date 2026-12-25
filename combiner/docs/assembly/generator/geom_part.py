@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""IKEA-style wordless wiring sheet for the Lobetek COMBINER.
+"""Illustrated wiring sheet for the Lobetek COMBINER.
 Board geometry is read from KiCad copies in ./src (read-only copies of the originals)."""
 import pcbnew, math, os
 from xml.sax.saxutils import escape
@@ -114,7 +114,7 @@ def stepnum(x,y,n,r=46):
     text(x, y + r*0.38, str(n), size=r*1.15, weight="bold")
 
 def check(x,y,s=1.0,c="#1a8a2e"):
-    # not used for colour; IKEA checks are black. keep black
+    # not used for colour; check marks are black. keep black
     path(f"M {x-22*s} {y+2*s} L {x-6*s} {y+20*s} L {x+26*s} {y-22*s}", sw=9*s, stroke=BLACK)
 def cross(x,y,s=1.0):
     line(x-22*s,y-22*s,x+22*s,y+22*s,w=9*s)

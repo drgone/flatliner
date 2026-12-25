@@ -1,12 +1,12 @@
 # COMBINER assembly sheet generator
 
-Rebuilds the IKEA-style assembly sheet in `docs/assembly/`:
+Rebuilds the illustrated assembly sheet in `docs/assembly/`:
 
 - `page1.png/.svg`: step 0 parts, step 1 the three power-wire runs
 - `page2.png/.svg`: step 2 INH wires, step 3 jumper panels for modes A, B and C
 - `page3.png/.svg`: step 4 the 6-pack stack, step 5 hot-swap
 - `page4.png/.svg`: step 6 logic sequence per mode, and the 6-pack A1 to B3 order
-- `combiner-ikea.png/.svg`: all four pages stacked (2400 x 13737)
+- `combiner-assembly.png/.svg`: all four pages stacked (2400 x 13737)
 
 ## Rebuild
 

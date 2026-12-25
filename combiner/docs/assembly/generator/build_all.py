@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Rebuild the COMBINER IKEA assembly sheet.
-Writes page1..4 .svg/.png and combiner-ikea .svg/.png into the parent docs/assembly folder.
+"""Rebuild the COMBINER illustrated assembly sheet.
+Writes page1..4 .svg/.png and combiner-assembly .svg/.png into the parent docs/assembly folder.
 Needs KiCad's python module (pcbnew) and cairosvg (pip install cairosvg)."""
 import os, re, sys
 GEN = os.path.dirname(os.path.abspath(__file__))
@@ -27,13 +27,13 @@ for n in (1, 2, 3):
     parts.append(f'<g transform="translate(0 {off})">{inner(svg)}</g>'); off += h - 5
 parts.append(f'<g transform="translate(0 {off})">{inner(svg4)}</g>'); off += H4
 comb = f'<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="{off}" viewBox="0 0 2400 {off}">' + "".join(parts) + "</svg>"
-open(out("combiner-ikea.svg"), "w").write(comb)
+open(out("combiner-assembly.svg"), "w").write(comb)
 print("H4", H4, "total", off)
 
 try:
     import cairosvg
 except ImportError:
     sys.exit("SVGs written to %s, but cairosvg is not installed so PNGs were not rendered: pip install cairosvg" % OUT)
-for n in ("page1", "page2", "page3", "page4", "combiner-ikea"):
+for n in ("page1", "page2", "page3", "page4", "combiner-assembly"):
     cairosvg.svg2png(url=out(n + ".svg"), write_to=out(n + ".png"))
 print("wrote SVGs and PNGs to", OUT)
