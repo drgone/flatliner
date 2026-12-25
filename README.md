@@ -16,7 +16,7 @@
 
 > **Warning:** Connect only 1S to 4S packs, maximum 17.5 V. The overvoltage cutoff (17.57 V nominal, 16.98-18.19 V worst case) turns the board off above 17.5 V and blocks 5S and 6S packs.
 
-> **Warning:** Set the cell jumpers for your pack. A setting for fewer cells under-protects the pack.
+> **Warning:** Match the cell jumpers to your pack. Boards ship with all jumpers open for 4S (13.37 V cutoff). If you bridge a jumper for a 1S, 2S, or 3S pack, do not connect a higher-cell pack later—the lower cutoff will let it over-discharge.
 
 > **Warning:** J3 pin 1 (SENSE) is not 3.3 V safe. It follows the battery voltage through 1 kΩ, up to 16.8 V (full 4S LiPo) or 17.4 V (full 4S LiHV). Do not connect it directly to a 3.3 V ADC input. Divide or clamp it first.
 
