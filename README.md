@@ -2,6 +2,8 @@
 
 **Flatliner** protects a 1S to 4S LiPo pack. The Analog Devices LTC4368-1 disconnects the pack on undervoltage, overvoltage, overcurrent or reverse polarity. Flatliner supplies VBAT, 5 V, 12 V, 9 V and 3.3 V to your devices.
 
+Use Flatliner for light-duty electronics up to 4.5 A total (about 65 W on 4S). Do not use Flatliner for motors, ESCs, or high-current loads.
+
 ![Assembled Flatliner board](renders/assembled-iso.png)
 
 | Top | Bottom |
