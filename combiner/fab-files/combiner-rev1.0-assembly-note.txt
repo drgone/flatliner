@@ -1,0 +1,28 @@
+COMBINER REV 1.0 (for Flatliner) — assembly / fab note
+=====================================================
+Board:            94.0 mm x 80.0 mm, 4 layers, 1 oz copper all layers, FR-4
+Finish:           lead-free HASL or ENIG
+Solder mask:      green, both sides
+Silkscreen:       white, both sides
+Assembly:         all SMD on top (F.Cu). No bottom SMD. 81 fitted placements/board (61 SMD + 20 THT).
+
+5 V hold-up fitted (option A) + eFuse & TVS safety protection:
+  C10 and C14 are both CAP-XX DMF4B5R5G105M3DTA0, fitted, in parallel on HOLD_CAP.
+  Charge from 5V_OUT through R15 + R16 + R17, three Bourns CRM2512-FX-1R60ELF in series (4.8 ohm).
+  Peak charge current is about 1.04 A from a 5.0 V rail (DERIVED).
+  Discharge back to 5V_OUT is through U12 TI TPS259470ARPWR (28.2 mOhm typ, always-on TRCB eFuse,
+  QFN-10 2x2 mm RPW0010A, auto-retry):
+    - R18 = 604R 1% sets ILIM = 5.52 A typ (4.97-6.07 A), scalable fast-trip ~11 A in 500 ns.
+    - R19/R20 = 47k / 12.4k 1% sets OVLO = 5.75 V typ rising (5.22 V falling).
+    - R21 = 1M 1% pulls EN/UVLO to HOLD_CAP (satisfies TI >=350 kOhm spec; internal UVP 2.53 V).
+    - C15 = 100 nF local decoupling on U12 IN (HOLD_CAP -> GND).
+  Rail overvoltage TVS clamps:
+    - D14 = Nexperia PTVS5V0S1UR,115 (SOD-123W, 5.0 V VRWM, 400 W) on 5V_OUT -> GND.
+    - D15 = Nexperia PTVS3V3S1UR,115 (SOD-123W, 3.3 V VRWM, 350 W) on 3V3_OUT -> GND.
+  The input LM74700 paths (Q7/Q8/Q9) block reverse current from 5V_OUT into IN1/2/3_5V.
+  CHAIN OUT stays sourced from IN1/2/3_5V through D12/D13 and is not fed by the hold-up caps.
+
+DNP / loose:
+  SHUNT_CHAIN  Wurth 60900213621 blue 2.54 mm shunt, qty 3, loose, user fit. DNP.
+  SHUNT_LATCH  Wurth 60900213521 red 2.54 mm shunt, qty 3, loose, user fit. DNP.
+  Wire pads J1-J29 are solder pads for 16 AWG wire, not placed parts.

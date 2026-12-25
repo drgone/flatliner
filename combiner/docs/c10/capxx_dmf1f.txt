@@ -1,0 +1,531 @@
+DATASHEET
+
+
+DMF4B5R5G105M3DTA0,
+5.5V, 1F, 40m, -40C to +70C
+Revision 1.9, Oct 2023
+
+
+
+
+ Electrical Specifications
+ Table 1: Absolute Maximum Ratings
+
+ Parameter                     Name          Conditions           Min       Typical   Max    Units
+
+ Terminal Voltage               Vpeak                                                 5.5     V
+
+ Temperature                    Tmax                                  -40             +70     °C
+
+
+ Table 2: Electrical Characteristics
+
+ Parameter                     Name          Conditions           Min       Typical   Max    Units
+
+ Terminal Voltage                Vn                                   0               5.5     V
+
+ Capacitance                     C            DC, 23°C            800        1000     1200    mF
+
+ ESR                            ESR           AC, 1kHz                        40      50     m
+
+                                             5.5V, 23°C
+                                                                                       6
+                                               120hrs
+ Leakage Current                 IL                                                           µA
+                                             4.2V, 23°C
+                                                                              1.5
+                                               120hrs
+
+ RMS Current                    IRMS               25°C                               5.5     A
+
+ Peak Current1                   IP                23°C                               30      A
+ 1Non-repetitive current, single pulse to discharge fully charged supercapacitor.
+
+
+
+
+ © CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                          Page 1 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+
+
+Table 3: Mechanical specification
+       Length (mm)                Width (mm)            Thickness “T” (mm)   Weight (gm)
+
+        30 ± 0.5mm                  14 ± 0.5               3.7 (max. 4.0)        1.3
+
+
+
+
+                          Mechanical drawing for DMF4B5R5G105M3DTA0
+
+
+Landing Pad Dimensions
+
+
+
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                         Page 2 of 14
+  Revision 1.9, Oct 2023
+
+  DMF4B5R5G105M3DTA0 DATASHEET
+
+  Part Numbering
+
+
+
+               ①              ②             ③          ④          ⑤             ⑥        ⑦           ⑧          ⑨
+① Series
+  Code                                                          ⑤ Nominal Capacitance
+  DMF                      High Peak Power Type                 First two are significant digits and the third expresses the
+                                                                number of zeroes which follow the two numbers
+
+                                                                   Code                  Nominal Capacitance
+② External Dimensions (L x W x T)
+                                                                    105                      10x105µF = 1F
+  Code          L (mm)            W (mm)          T (mm)
+   3Z          21.0±0.5         14.0±0.5        3.2 (max 3.4)
+                                                                ⑥ Capacitance Tolerance
+   4B          30.0±0.5         14.0±0.5        3.7 (max 4.0)
+                                                                   Code                        Tolerance
+                                                                     M                            ±20%
+③ Rated Voltage
+  Code                        Rated Voltage                     ⑦ External Terminal
+  5R5                             DC 5.5V                          Code                 Terminal Specification
+                                                                     3D               3 Terminals (+/-/Balance)
+④ ESR
+  Code                         ESR @ 1kHz                       ⑧ Packaging
+    H                              45mΩ                            Code                 Package Specification
+    G                              40mΩ                               T                  Tray type, 50pcs/Tray
+
+
+                                                                ⑨ Inhouse Specification Code
+                                                                Expressed by two-digit alphanumerics
+
+
+  Printing
+    Capacitance                 Series Code + LW Size Code
+
+
+
+
+                                                                Negative Terminal
+
+                                                                Balance Terminal
+
+                                                                Positive Terminal
+
+                                                                Rated Voltage
+
+
+    Batch ID                         Manufacturer (CAP-XX or MURATA)
+
+  © CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690     | www.cap-xx.com                                            Page 3 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+Batch ID
+
+
+
+
+ ①          ②            ③
+
+
+① Year
+ Code                    Year
+ 9                       2019
+ A                       2020
+ B                       2021
+ C                       2022
+ D                       2023
+ :                       :
+ Y                       2044
+ Z                       2045
+
+
+② Month
+ Code                    Month
+ F                       January
+ G                       February
+ H                       March
+ J                       April
+ K                       May
+ L                       June
+ M                       July
+ N                       August
+ P                       September
+ Q                       October
+ R                       November
+ S                       December
+
+
+③ 3-digit Unique ID
+This 3 digit number is used to uniquely identify the batch within the month.
+
+
+
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com             Page 4 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+Definition of Terms
+In its simplest form, the Equivalent Series Resistance (ESR) of a capacitor is the real part of the
+complex impedance. In the time domain, it can be found by applying a step discharge current to a
+charged cell as in Fig. 1. In this figure, the supercapacitor is pre-charged and then discharged with
+a current pulse, I =1A for duration 0.01 sec.
+
+
+
+
+                Fig 1: Effective capacitance, instantaneous capacitance and ESR for
+                                       DMF4B5R5G105M3DTA0
+
+
+The ESR is found by dividing the instantaneous voltage step (∆V) by I. In this example = (5.494V-
+5.452V)/1A = 42mΩ.
+
+
+The instantaneous capacitance (Ci) can be found by taking the inverse of the derivative of the
+voltage, and multiplying it by I.
+
+
+The effective capacitance for a pulse of duration tn, Ce(tn) is found by dividing the total charge
+removed from the capacitor (∆Qn) by the voltage lost by the capacitor (∆Vn). For constant current
+Ce(tn) = I x tn/Vn. Ce increases as the pulse width increases and tends to the DC capacitance
+value as the pulse width becomes very long (~10 secs). After 2msecs, Fig 1 shows the voltage
+drop V2ms = (5.452 V – 5.431V) = 21mV. Therefore Ce(2ms) = 1A x 2ms/21mV = 95.2mF. After
+10ms, the voltage drop = 5.452 V – 5.415V = 37mV. Therefore Ce(10ms) = 1 A x 10ms/37mV =
+270.2mF. The DC capacitance of DMF4B5R5G105M3DTA0 = 1F. Note that ∆V, or I*R drop, is not
+included because very little charge is removed from the capacitor during this time. Ce shows the
+time response of the capacitor and it is useful for predicting circuit behaviour in pulsed
+applications.
+
+
+
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                          Page 5 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+Measurement of DC Capacitance
+
+
+
+
+                Fig 2: Measurement of DC Capacitance for a DMF4B5R5G105M3DTA0
+Fig 2 shows the measurement of DC capacitance by drawing a constant 100mA current from a
+fully charged supercapacitor and measuring the time taken to discharge from 80% to 40% of Vrated.
+In this case, C = 0.1A x 21.75/(4.4-2.2)V = 0.99F, which is well within the 1F +/- 20% tolerance for
+a DMF4B5R5G105M3DTA0 cell.
+
+
+Measurement of ESR
+
+
+
+
+                         Fig 3: Measurement of ESR for a DMF4B5R5G105M3DTA0
+Fig 3 shows DC measurement of ESR by applying a step load current to the supercapacitor and
+measuring the resulting voltage drop. CAP-XX waits for a delay of 50µs after the step current is
+applied to ensure the voltage and current have settled. In this case the ESR is measured as
+31.5mV/1.02A = 30.9mΩ.
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                         Page 6 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+Effective Capacitance
+
+
+
+
+                                         Fig 4: Effective Capacitance
+Fig 4 shows the effective capacitance for the DMF4B5R5G105M3DTA0 @ 23°C. This shows that
+for a 1ms PW, you will measure 6% of DC capacitance or 60mF. At 10msecs you will measure
+28% of the DC capacitance, and at 100msecs you will measure 71% of DC capacitance. Ceffective
+is a time domain representation of the supercapacitor's frequency response. If, for example, you
+were calculating the voltage drop if the supercapacitor was supporting 1A for 10msecs, then you
+would use the Ceff(10msecs) = 28% of DC capacitance = 280mF, so Vdrop = 1A x ESR + 1A x
+duration/C = 1A x 40mΩ + 1A x 10ms / 280mF = 76mV. The next section on pulse response
+shows how the effective capacitance is sufficient for even short pulse widths.
+
+
+Pulse Response
+                                                                        Fig 5 shows that the DMF
+                                                                        supercapacitor does an
+                                                                        excellent job supporting a
+                                                                        GPRS class 10 pulse train,
+                                                                        drawing 1.8A for 1.1ms at
+                                                                        25% duty cycle. The source
+                                                                        is current limited to 0.6A and
+                                                                        the supercapacitor provides
+                                                                        the 1.2A difference to
+                                                                        achieve the peak current. At
+                                                                        first glance the freq response
+                                                                        of Fig 8 indicates the
+                                                                        supercapacitor would not
+                                                                        support a 1ms pulse, but the
+                                                                        Ceff of 60mF coupled with
+                                                                        the low ESR supports this
+                                                                        pulse train with only ~90mV
+                                                                        droop in the supply rail.
+        Fig 5: DMF4B5R5G105M3DTA0 Pulse Response with GPRS Class 10 Pulse Train
+
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                          Page 7 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+DC Capacitance variation with temperature
+
+
+
+
+                              Fig 6: Capacitance change with temperature
+Fig 6 shows that DC capacitance is approximately constant with temperature.
+
+
+
+ESR variation with temperature
+
+
+
+
+                                   Fig 7: ESR change with temperature
+Fig 7 shows that ESR at -40°C is ~1.8 x ESR at room temp, and that ESR at 70ºC is ~0.8 x ESR at
+room temperature.
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                    Page 8 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+Frequency Response
+
+
+
+
+       Fig 8: Frequency Response of Impedance (biased at 5.5V with a 50mV test signal)
+
+
+
+
+                     Fig 9: Frequency Response of ESR, Capacitance & Inductance
+Fig 8 shows the supercapacitor behaves as an ideal capacitor until approx. 2.2 Hz when the
+magnitude no longer rolls off proportionally to 1/freq and the phase crosses -45°. Performance of
+supercapacitors with frequency is complex and the best predictor of performance is Fig 4 showing
+effective capacitance as a function of pulse width.
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                       Page 9 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+Leakage Current
+
+
+
+
+                                           Fig 10: Leakage Current
+Fig 10 shows the leakage current for DMF4B5R5G105M3DTA0 at room temperature. The leakage
+current decays over time, and the equilibrium value leakage current will be reached after ~120hrs
+at room temperature. The typical equilibrium leakage current is 5µA at room temperature.
+
+
+
+Charge Current
+
+
+
+
+ Fig 11: Charging a single cell of DMF4B5R5G105M3DTA0 (single cell: 2F) with low current
+The corollary to the slow decay in leakage currents shown in Fig 10 is that charging a
+supercapacitor at very low currents takes longer than theory predicts. At higher charge currents,
+the charge rate is as theory predicts. For example, it should take 2F x 2.7V / 0.00002A = 75hrs to
+charge a 2 F supercapacitor to 2.7V at 20µA, but Fig 11 shows it took 100hrs. At 100µA charging
+occurs at a rate close to the theoretical rate.
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                       Page 10 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+RMS Current
+
+
+
+
+               Fig 12: Temperature rise in DMF4B5R5G105M3DTA0 with RMS current
+Continuous current flow into/out of the supercapacitor will cause self-heating, which limits the
+maximum continuous current the supercapacitor can handle. This is measured by a current square
+wave with 50% duty cycle, charging the supercapacitor to rated voltage at a constant current, then
+discharging the supercapacitor to half rated voltage at the same constant current value. For a
+square wave with 50% duty cycle, the RMS current is the same as the current amplitude. Fig 12
+shows the increase in temperature as a function of RMS current. From this, the maximum RMS
+current in an application can be calculated, for example, if the ambient temperature is 40C, and
+the maximum desired temperature for the supercapacitor is 70C, then the maximum RMS current
+should be limited to 4.4A, which causes a 30C temperature increase.
+
+
+
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                      Page 11 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+Packaging
+DMF4B5R5G105M3DTA0
+                 250 mm
+                                                                Minimum Packaging Quantity (500pcs)
+
+                                                              Outer Package,              Cover Tray
+                                                              sealed plastic bag
+
+
+
+                                                                                              10 Trays
+                                         250 mm                                               Total 500pcs
+
+
+
+
+                                                                                        Weight of 500 piece
+                                                                                        package (parts + trays +
+                                                                                        plastic bag) = 1066gms
+                                500pcs            500pcs
+                                  abel              abel
+
+
+                                                                        abel
+
+                          inimum shipping uantity 500pcs
+
+
+
+
+CAP-XX uses sustainable packaging. All our packaging material are recyclable. The clear product
+trays are made from Polystyrene. ESD safe bubble wraps and bags are made from LDPE. The
+shipping boxes are corrugated cardboard. Please ensure all packaging is disposed in accordance
+with the relevant recycling procedures of the region where CAP-XX products are used.
+
+
+
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690      | www.cap-xx.com                                    Page 12 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+Storage
+CAP-XX recommends storing supercapacitors in their original packaging in an air-conditioned
+room at < 30C and < 60% relative humidity. CAP-XX supercapacitors can be stored at any
+temperature not exceeding their maximum operating temperature but storage at continuous high
+temperature and humidity is not recommended and will cause premature ageing.
+Do not store supercapacitors in the following environments:
+    •    High temperature / high humidity
+    •    Direct sunlight
+    •    In direct contact with water, salt, oil or other chemicals
+    •    In direct contact with corrosive materials, acids, alkalis or toxic gases
+    •    Dusty environment
+    •    In environments subjected to shock and vibration
+
+Cautions before use
+CAP-XX supercapacitors are “burned in” during production, and have a defined polarity, as shown
+by the positive terminal marked on the face of the product. Reversing the polarity of the device will
+not damage the device but may cause a rise in the ESR and will void the warranty. Please verify
+the orientation of the supercapacitor in accordance with the product markings before assembly.
+CAP-XX supercapacitors are heat-sensitive. Over-heating of the supercapacitor may result in a
+degradation of performance and useful life.
+CAP-XX supercapacitors must only be used within their rated voltage range. Over-voltage may
+cause swelling and eventually, product failure.
+CAP-XX supercapacitors are fully discharged when shipped. Devices should be handled and
+soldered in a discharged state.
+
+Soldering and Assembling
+CAP-XX supercapacitors are designed for direct soldering onto the PCB. Soldering the terminals to
+the PCB will ensure the highest contact reliability and lowest contact resistance. Do NOT solder
+directly to the device casing. This will cause permanent internal damage to the supercapacitor.
+CAP-XX supercapacitors are NOT SUITABLE for infrared reflow soldering, hot-air reflow soldering,
+or wave soldering. They should be mounted as a secondary operation, using a manual soldering
+iron, a hot bar soldering jig, conductive adhesive, ultrasonic welding or laser welding.
+CAP-XX recommends the use of a water-soluble flux, or a no-clean (low residue) flux, and low
+temperature solder compounds.
+Please solder under the following conditions:
+    •    Solder Type: Resin flux cored solder wire (ø1.2mm)
+    •    Solder: Lead-free solder: Sn-3Ag-0.5Cu
+    •    Soldering iron temperature at 350°C±10°C
+    •    Solder iron wattage: 70W or less
+    •    Soldering time: 3 to 4sec.
+    •    The same terminal should be soldered 3 or less times.
+If a hot-air gun is used to reflow the solder during a re-mount or de-mount, care must be taken to
+prevent excessive heating of the package adjacent to the solder terminals. Allow at least 15 sec
+between successive soldering attempts for the device to cool down.
+Please consult CAP-XX if you wish to wash the device after soldering.
+
+
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                         Page 13 of 14
+Revision 1.9, Oct 2023
+
+DMF4B5R5G105M3DTA0 DATASHEET
+
+Vibration and Shock Testing
+Shock
+CAP-XX has undertaken tests in accordance with IEC68-2-27 to determine the effects of repeated
+shocks on both the mechanical integrity and electrical performance of its supercapacitors:
+
+    •    Type:                     Half-Sine
+    •    Amplitude:                30G
+    •    Duration:                 18ms
+    •    No. of cycles:            3 in each direction (18 in total)
+    •    No. of axes:              3, orthogonal
+Results: final C ≥ 80% of initial, final ESR ≤ 120% of initial, the final thickness is within
+specification.
+
+Note that this test was undertaken on the standard product with adhesive mounting tape (3M 8x20mm). To
+achieve the highest levels of resistance to shock, CAP-XX recommends the use of an adhesive mounting
+tape on the underside of the device.
+
+Vibration
+CAP-XX has undertaken tests to determine the effects of sustained vibration on both the
+mechanical integrity and electrical performance of its supercapacitors.
+The test requirement is in accordance with IEC60065-2-6.
+
+    •    Type:                     Sinusoidal
+    •    Frequency:                10 - 500Hz
+    •    Amplitude:                0.75 mm or acceleration: 100 m/s2 (whichever is less stringent)
+    •    Sweep Rate:               1 min/octave
+    •    No. of cycles:            10 (10Hz - 500Hz - 10Hz)
+    •    No. of axes:              3, orthogonal
+    •    Total test time:          6 hours
+Results: final C ≥ 80% of initial, final ESR ≤ 120% of initial, the final thickness is within
+specification.
+
+Note that this test was undertaken on the standard product with adhesive mounting tape (3M 8x20mm). To
+achieve the highest levels of resistance to shock, CAP-XX recommends the use of an adhesive mounting
+tape on the underside of the device.
+
+Drop Test
+CAP-XX has undertaken tests to determine the effects of repeated drops on both the mechanical
+integrity and electrical performance of its supercapacitors:
+
+Supercapacitor is discharged
+    •    Mount product to 150g box with adhesive mounting tape (Nitto No.5000NS)
+    •    Drop the box from 0.25m / 0.5m / 1.0m / 1.5m
+    •    Repeat 3 times for 6 sides (18 in total)
+Results: No electrical or mechanical degradation observed.
+
+
+
+© CAP-XX Pty Limited 2023 | Tel +61 2 9420 0690   | www.cap-xx.com                              Page 14 of 14
+

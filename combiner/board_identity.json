@@ -1,0 +1,13 @@
+{
+  "product_name": "COMBINER",
+  "wordmark": "COMBINER",
+  "parts_line": "LM74700/LM66200",
+  "rev": "REV 1.0",
+  "spec_line": "FOR FLATLINER · 3 INPUT · 3 MODE · REV 1.0",
+  "spec_line_fallback_sep": " | ",
+  "license": "CERN-OHL-S v2",
+  "src_line": "SRC: github.com/drgone/flatliner/combiner",
+  "fab_notes_title": "COMBINER REV 1.0 (for Flatliner)",
+  "title_block_rev": "1.0",
+  "fab_prefix": "combiner-rev1.0"
+}
