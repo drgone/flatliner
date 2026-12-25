@@ -2,6 +2,12 @@
 
 Lobetek COMBINER, REV 1.0: per-rail OR combiner for up to three Flatliner Rev 8.4 boards, with three jumper modes (OR with hot swap, chain that re-arms, chain that holds) and 6-pack stacking. Licence: CERN-OHL-S v2.
 
+![Assembled COMBINER Rev 1.0 board](renders/combiner-3d-top.png)
+
+| Top | Bottom |
+|---|---|
+| ![COMBINER Rev 1.0 PCB top](renders/combiner-top.png) | ![COMBINER Rev 1.0 PCB bottom](renders/combiner-bottom.png) |
+
 ## Assembly sheet
 
 IKEA-style assembly sheet: parts, power and INH wiring, jumper modes, 6-pack stacking, hot-swap, and the logic sequence for each mode.
@@ -38,7 +44,7 @@ The input LM74700 / CSD17576Q5B paths have the FET source on IN1/2/3_5V and drai
 - **Rail overvoltage TVS clamps:**
   - `D14` (`5V_OUT -> GND`): Nexperia `PTVS5V0S1UR,115` (SOD-123W, 400 W, `V_RWM = 5.0 V`, `V_BR = 6.4–7.0 V`, `V_CL = 9.2 V @ 43.5 A`, `I_RM = 5 µA` typ).
   - `D15` (`3V3_OUT -> GND`): Nexperia `PTVS3V3S1UR,115` (SOD-123W, 350 W, `V_RWM = 3.3 V`, `V_BR = 5.2–6.0 V`, `V_CL = 8.0 V @ 43.8 A`, `I_RM = 5 µA` typ; protects `U10`/`U11` LM66200 6.0 V abs max).
-- **Fitted placements:** 81/board (61 SMD + 20 THT; 567 across 7 boards, within PCBWay's 600-placement tier).
+- **Fitted placements:** 81/board (75 SMD + 6 THT headers; 567 placements and 84 THT solder joints across 7 boards, within PCBWay's $29 tier limits).
 
 ## Operating Modes & Hot-Swapping
 

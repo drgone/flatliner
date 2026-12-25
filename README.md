@@ -89,6 +89,8 @@ Fit-check prints: [mechanical/rev8.3_assembled_dummy_xt60fit.stl](mechanical/rev
 
 [combiner/](combiner/) is the Lobetek COMBINER Rev 1.0, a 3-input per-rail OR combiner for up to three Flatliner boards. It has three jumper-selected modes (Parallel, Daisy, Latched) and CHAIN IN / CHAIN OUT stacking for six packs. See [combiner/README.md](combiner/README.md) for the modes, the assembly sheet, and the fab files.
 
+![Assembled COMBINER Rev 1.0 board](combiner/renders/combiner-3d-top.png)
+
 ## Provenance & License
 
 **Starting point.** Flatliner started from TKontu's [`ltc4368-2s-protector`](https://github.com/TKontu/ltc4368-2s-protector), a 2S LiPo protector built around the LTC4368. The LTC4368 reference topology comes from Analog Devices' **DC2418A** demo board. Flatliner is not affiliated with, sponsored by, or endorsed by TKontu or Analog Devices.
