@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Illustrated wiring sheet for the Lobetek COMBINER.
+"""Illustrated wordless wiring sheet for the Lobetek COMBINER.
 Board geometry is read from KiCad copies in ./src (read-only copies of the originals)."""
 import pcbnew, math, os
 from xml.sax.saxutils import escape
@@ -114,7 +114,7 @@ def stepnum(x,y,n,r=46):
     text(x, y + r*0.38, str(n), size=r*1.15, weight="bold")
 
 def check(x,y,s=1.0,c="#1a8a2e"):
-    # not used for colour; check marks are black. keep black
+    # checks are drawn black
     path(f"M {x-22*s} {y+2*s} L {x-6*s} {y+20*s} L {x+26*s} {y-22*s}", sw=9*s, stroke=BLACK)
 def cross(x,y,s=1.0):
     line(x-22*s,y-22*s,x+22*s,y+22*s,w=9*s)
@@ -170,25 +170,38 @@ def combiner(ox, oy, s, caps=None, labels=True, detail=True, hl=None, faint_caps
             rect(x1, y-1.9, x2-x1, 3.8, sw=2.2/s, fill=BLUE if c=="blue" else RED, rx=0.5)
             # bridge line hint
     if labels:
-        fs = 2.6
+        # Anchors follow the 94 x 80 mm silk: left-column rails are rotated in the
+        # strip between the board edge and the outer pads; inner-column rails sit
+        # just right of the inner pads; IN1/IN2/IN3 sit above each input group.
+        fs = 2.05
         rows_lbl = {"VBAT":"VBAT","12V":"12V","9V":"9V","5V":"5V","3V3":"3.3V","GND":"GND"}
+        for col in ("IN1", "IN2", "IN3"):
+            for row in ("VBAT", "12V", "9V", "5V"):
+                x, y = CPAD[(col, row)]
+                text(-0.7, y + fs*0.36, rows_lbl[row], size=2.15, anchor="end")
+            for row in ("GND", "3V3"):
+                x, y = CPAD[(col, row)]
+                text(14.35, y + fs*0.36, rows_lbl[row], size=fs, anchor="start")
+            ix, iy = CPAD[col + "_INH"]
+            text(14.35, iy + fs*0.36, "INH", size=fs, anchor="start")
+        for col, yy in (("IN1", 4.05), ("IN2", 29.15), ("IN3", 52.05)):
+            text(8.5, yy, col, size=2.35, weight="bold")
         for row in ROWS:
-            x,y = CPAD[("IN1",row)]
-            text(3.5, y+fs*0.36, rows_lbl[row], size=fs, anchor="middle")
-            x,y = CPAD[("OUT",row)]
-            text(82.4, y+fs*0.36, rows_lbl[row], size=fs, anchor="middle")
-        for col,x in (("IN1",9.0),("IN2",16.0),("IN3",23.0)):
-            text(x, 3.8+fs*0.36, col, size=fs, weight="bold")
-        text(91.5, 3.8+fs*0.36, "OUT", size=fs, weight="bold")
-        text(3.5, CPAD["IN1_INH"][1]+fs*0.36, "INH", size=fs)
-        text(9.0, 50.2+fs*0.36, "CHAIN IN", size=fs*0.85)
-        text(64.2, CPAD["CHAIN_OUT"][1]+fs*0.36, "CHAIN OUT", size=fs*0.8, anchor="end")
-        text(31.8, 69.0+fs*0.36, "CHAIN", size=fs*0.85, anchor="end")
-        text(31.8, 74.0+fs*0.36, "LATCH", size=fs*0.85, anchor="end")
-        for ref,(p1,p2) in CJUMP.items():
-            cx = (p1[0]+p2[0])/2
-            if p1[1] < 71: text(cx, 66.6, ref, size=fs*0.75)
-            else: text(cx, 77.6, ref, size=fs*0.75)
+            x, y = CPAD[("OUT", row)]
+            text(79.6, y + fs*0.36, rows_lbl[row], size=fs, anchor="end")
+        text(88.7, 6.55, "OUT", size=2.35, weight="bold")
+        text(25.1, 50.55, "CHAIN IN", size=1.35, anchor="end")
+        text(88.5, 55.55, "CHAIN OUT", size=1.55)
+        # Jumper block silk is x 25.7-42.3, y 41.4-57.5. C10 starts at y 59.1.
+        text(34.0, 43.55, "CHAIN", size=1.35)
+        text(43.05, 48.15, "LATCH", size=1.55, anchor="start")
+        for ref, (p1, p2) in CJUMP.items():
+            cx = (p1[0] + p2[0]) / 2
+            if p1[1] < 50:
+                text(cx, 40.55, ref, size=1.55)
+        # LATCH-row refs sit to the right of the silk box, clear of C10 (top y 59.1)
+        for ref, xx in (("JP6", 44.3), ("JP3", 47.6), ("JP4", 50.9)):
+            text(xx, 54.55, ref, size=1.45)
     if hl:
         for k in hl:
             x,y = CPAD[k]

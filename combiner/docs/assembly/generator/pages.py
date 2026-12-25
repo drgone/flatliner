@@ -152,7 +152,7 @@ def step3(y):
         cs = 5.2
         combiner(x + 40, yy + 80, cs, caps=caps)
         jumper_closeup(x + 110, yy + 80 + 80*cs + 70, 15, caps)
-        ic(x + 90, yy + 80 + 80*cs + 330)
+        ic(x + 90, yy + 80 + 80*cs + 430)
     return yy + h + 200
 
 def page2():
@@ -233,14 +233,43 @@ def step4(y):
         xx = right + 28 + k*22
         wire(round_corners([sa, (xx, sa[1]), (xx, sb[1]), sb], 20), w=6)
         dot(*sa, r=6); dot(*sb, r=6)
-    load_x = right + 28 + 6*22 + 24
-    # load tap from tie bus: from the rightmost lane
-    # CHAIN OUT (A) -> CHAIN IN (B): out right, down past OUT lanes, left under? route left side
+    # LOAD taps off the shared OUT bus, to the right. CHAIN is routed outside the LOAD
+    # so the six tap branches do not cross the chain wire.
+    lanes = [right + 28 + k*22 for k in range(6)]
+    gap_top = ay + C_H*cs
+    gap_bot = by
+    mid = (gap_top + gap_bot) / 2
+    tap_pitch = 36
+    tap_ys = [mid + (k - 2.5)*tap_pitch for k in range(6)]
+    load_x = lanes[-1] + 78
+    load_w = 200
+    load_top = tap_ys[0] - 46
+    load_bot = tap_ys[-1] + 46
+    rows_lbl = {"VBAT":"VBAT","12V":"12V","9V":"9V","5V":"5V","3V3":"3.3V","GND":"GND"}
+    for k, row in enumerate(ROWS):
+        xk = lanes[k]
+        yt = tap_ys[k]
+        crosses = lanes[k+1:]
+        hop = 9
+        d = [f"M {xk:.1f} {yt:.1f}"]
+        for cxr in crosses:
+            d.append(f"L {cxr-hop:.1f} {yt:.1f}")
+            d.append(f"A {hop:.1f} {hop:.1f} 0 0 1 {cxr+hop:.1f} {yt:.1f}")
+        d.append(f"L {load_x:.1f} {yt:.1f}")
+        path(" ".join(d), sw=6)
+        dot(xk, yt, r=7)
+        text(load_x - 10, yt - 8, rows_lbl[row], size=18, anchor="end")
+    rect(load_x, load_top, load_w, load_bot-load_top, sw=4, rx=8)
+    mx = load_x + load_w/2
+    my = (load_top + load_bot)/2 - 18
+    poly([(mx+15, my-52),(mx-22, my+6),(mx+2, my+6),(mx-18, my+52),(mx+28, my-10),(mx+3, my-10)], sw=3, fill=BLACK)
+    text(mx, load_bot - 22, "LOAD", size=36, weight="bold")
+    # CHAIN OUT (A) -> CHAIN IN (B): out right past the LOAD, down, left under board B
     pc = A(CPAD["CHAIN_OUT"]); pi = B(CPAD["CHAIN_IN"])
     sc = (pc[0] + 2.1*cs, pc[1])
-    xr = right + 28 + 6*22 + 8
+    xr = load_x + load_w + 36
     yb = by + C_H*cs + 60
-    xl = ax - 40
+    xl = ax - 120
     si = (pi[0] - 2.1*cs, pi[1])
     wire(round_corners([sc, (xr, sc[1]), (xr, yb), (xl, yb), (xl, si[1]), si], 24), w=7, dash=None)
     dot(*sc, r=7); dot(*si, r=7)

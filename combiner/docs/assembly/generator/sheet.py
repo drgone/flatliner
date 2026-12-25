@@ -133,29 +133,34 @@ def panel_inh(ox, oy, s_f=8.0, s_c=9.0):
 # ---------- jumper close-up ----------
 def jumper_closeup(ox, oy, s, caps):
     """standalone close-up of the jumper block, same left-to-right order as the board:
-    CHAIN row JP5 JP1 JP2, LATCH row JP6 JP3 JP4. ox,oy = top-left of the CHAIN box."""
-    # board coords: CHAIN box (32.5,67.3)-(52.8,70.7); LATCH box (32.5,72.3)-(52.8,75.7)
-    bx0 = 32.5
+    CHAIN row JP5 JP1 JP2, LATCH row JP6 JP3 JP4.
+    ox,oy = top-left of the silk box around both rows (board 25.72, 41.42)."""
+    bx0, by0 = 25.72, 41.42
     X = lambda bx: ox + (bx - bx0)*s
-    Y = lambda by: oy + (by - 67.3)*s
-    for (ya, yb) in ((67.3,70.7),(72.3,75.7)):
-        rect(X(32.5), Y(ya), (52.8-32.5)*s, (yb-ya)*s, sw=3)
-    fs = 1.9*s
-    text(X(31.8), Y(69.0)+fs*0.36, "CHAIN", size=fs, anchor="end")
-    text(X(31.8), Y(74.0)+fs*0.36, "LATCH", size=fs, anchor="end")
+    Y = lambda by: oy + (by - by0)*s
+    rect(X(25.72), Y(41.42), (42.28-25.72)*s, (57.48-41.42)*s, sw=3)
+    fs = 1.7*s
+    text(X(24.9), Y(47.55)+fs*0.36, "CHAIN", size=fs, anchor="end")
+    text(X(24.9), Y(53.90)+fs*0.36, "LATCH", size=fs, anchor="end")
     for ref,(p1,p2) in CJUMP.items():
         for (x,y) in (p1,p2):
             rect(X(x-0.85), Y(y-0.85), 1.7*s, 1.7*s, sw=2.5, fill="white")
         xa = X(min(p1[0],p2[0]) - 1.3); xb = X(max(p1[0],p2[0]) + 1.3)
-        rect(xa, Y(p1[1]) - 1.45*s, xb-xa, 2.9*s, sw=2.5, rx=0.3*s)
+        ya = min(p1[1], p2[1]) - 1.45
+        yb = max(p1[1], p2[1]) + 1.45
+        rect(xa, Y(ya), xb-xa, (yb-ya)*s, sw=2.5, rx=0.3*s)
         cx = (X(p1[0]) + X(p2[0]))/2
-        if p1[1] < 71: text(cx, Y(66.4), ref, size=fs*0.9)
-        else: text(cx, Y(77.9), ref, size=fs*0.9)
+        if p1[1] < 50:
+            text(cx, Y(40.15), ref, size=fs*0.95)
+        else:
+            text(cx, Y(60.15), ref, size=fs*0.95)
         c = caps.get(ref)
         if c:
             x1 = X(min(p1[0],p2[0]) - 1.6); x2 = X(max(p1[0],p2[0]) + 1.6)
-            rect(x1, Y(p1[1]) - 1.9*s, x2-x1, 3.8*s, sw=3, fill=BLUE if c=="blue" else RED, rx=0.5*s)
-    return (X(52.8), Y(77.9)+fs)
+            ytop = min(p1[1], p2[1]) - 1.7
+            ybot = max(p1[1], p2[1]) + 1.7
+            rect(x1, Y(ytop), x2-x1, (ybot-ytop)*s, sw=3, fill=BLUE if c=="blue" else RED, rx=0.5*s)
+    return (X(42.28), Y(60.15)+fs)
 
 # ================= compose =================
 pages = []

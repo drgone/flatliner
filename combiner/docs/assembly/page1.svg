@@ -94,33 +94,47 @@
 <rect x="28.1" y="47.9" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.6" fill="white"/>
 <rect x="28.1" y="51.8" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.6" fill="white"/>
 <rect x="28.1" y="54.3" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.6" fill="white"/>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">INH</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="#111">CHAIN IN</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="#111">CHAIN OUT</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">CHAIN</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">LATCH</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">3.3V</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="#111">CHAIN IN</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">CHAIN OUT</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="#111">CHAIN</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="#111">LATCH</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
 </g>
 <line x1="60.0" y1="340.0" x2="2340.0" y2="340.0" stroke="#111" stroke-width="3" stroke-linecap="butt"/>
 <circle cx="110.0" cy="410.0" r="46.0" stroke="#111" stroke-width="6" fill="white"/>
@@ -215,33 +229,47 @@
 <rect x="28.1" y="47.9" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.42857142857142855" fill="white"/>
 <rect x="28.1" y="51.8" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.42857142857142855" fill="white"/>
 <rect x="28.1" y="54.3" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.42857142857142855" fill="white"/>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">INH</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="#111">CHAIN IN</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="#111">CHAIN OUT</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">CHAIN</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">LATCH</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">3.3V</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="#111">CHAIN IN</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">CHAIN OUT</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="#111">CHAIN</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="#111">LATCH</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
 </g>
 <text x="611.6" y="704.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="44" text-anchor="start" font-weight="bold" fill="#111">×1</text>
 <g transform="translate(760.0 600.0) scale(4.6)">
@@ -467,33 +495,47 @@
 <rect x="28.1" y="47.9" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="51.8" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="54.3" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">INH</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="#111">CHAIN IN</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="#111">CHAIN OUT</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">CHAIN</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">LATCH</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">3.3V</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="#111">CHAIN IN</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">CHAIN OUT</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="#111">CHAIN</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="#111">LATCH</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
 </g>
 <circle cx="604.0" cy="1276.0" r="28.0" stroke="#111" stroke-width="5" fill="white"/>
 <text x="604.0" y="1286.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29.400000000000002" text-anchor="middle" font-weight="bold" fill="#111">F1</text>
@@ -666,60 +708,88 @@
 <rect x="28.1" y="47.9" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="51.8" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="54.3" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">VBAT</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">12V</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">9V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">5V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">3.3V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">GND</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">IN1</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">IN2</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">IN3</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">OUT</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">INH</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">INH</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.71" stroke-linejoin="round">CHAIN IN</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="#111">CHAIN IN</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.67" stroke-linejoin="round">CHAIN OUT</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="#111">CHAIN OUT</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.71" stroke-linejoin="round">CHAIN</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">CHAIN</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.71" stroke-linejoin="round">LATCH</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">LATCH</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP1</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP2</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP3</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP4</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP6</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">VBAT</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">12V</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">9V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">5V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">INH</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">VBAT</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">12V</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">9V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">5V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">INH</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">VBAT</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">12V</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">9V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">5V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">INH</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">IN1</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">IN2</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">IN3</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">VBAT</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">12V</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">9V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">5V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">3.3V</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">OUT</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.43" stroke-linejoin="round">CHAIN IN</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="#111">CHAIN IN</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">CHAIN OUT</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">CHAIN OUT</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.43" stroke-linejoin="round">CHAIN</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="#111">CHAIN</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">LATCH</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="#111">LATCH</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">JP1</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">JP2</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">JP5</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.46" stroke-linejoin="round">JP6</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.46" stroke-linejoin="round">JP3</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.46" stroke-linejoin="round">JP4</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
 </g>
 <circle cx="604.0" cy="1276.0" r="28.0" stroke="#111" stroke-width="5" fill="white"/>
 <text x="604.0" y="1286.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29.400000000000002" text-anchor="middle" font-weight="bold" fill="#111">F1</text>
@@ -862,33 +932,47 @@
 <rect x="28.1" y="47.9" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="51.8" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="54.3" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">INH</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="#111">CHAIN IN</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="#111">CHAIN OUT</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">CHAIN</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">LATCH</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">3.3V</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="#111">CHAIN IN</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">CHAIN OUT</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="#111">CHAIN</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="#111">LATCH</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
 </g>
 <circle cx="604.0" cy="2266.0" r="28.0" stroke="#111" stroke-width="5" fill="white"/>
 <text x="604.0" y="2276.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29.400000000000002" text-anchor="middle" font-weight="bold" fill="#111">F2</text>
@@ -1061,60 +1145,88 @@
 <rect x="28.1" y="47.9" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="51.8" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="54.3" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">VBAT</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">12V</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">9V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">5V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">3.3V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">GND</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">IN1</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">IN2</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">IN3</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">OUT</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">INH</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">INH</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.71" stroke-linejoin="round">CHAIN IN</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="#111">CHAIN IN</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.67" stroke-linejoin="round">CHAIN OUT</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="#111">CHAIN OUT</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.71" stroke-linejoin="round">CHAIN</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">CHAIN</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.71" stroke-linejoin="round">LATCH</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">LATCH</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP1</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP2</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP3</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP4</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP6</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">VBAT</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">12V</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">9V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">5V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">INH</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">VBAT</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">12V</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">9V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">5V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">INH</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">VBAT</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">12V</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">9V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">5V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">INH</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">IN1</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">IN2</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">IN3</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">VBAT</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">12V</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">9V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">5V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">3.3V</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">OUT</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.43" stroke-linejoin="round">CHAIN IN</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="#111">CHAIN IN</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">CHAIN OUT</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">CHAIN OUT</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.43" stroke-linejoin="round">CHAIN</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="#111">CHAIN</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">LATCH</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="#111">LATCH</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">JP1</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">JP2</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">JP5</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.46" stroke-linejoin="round">JP6</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.46" stroke-linejoin="round">JP3</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.46" stroke-linejoin="round">JP4</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
 </g>
 <circle cx="604.0" cy="2266.0" r="28.0" stroke="#111" stroke-width="5" fill="white"/>
 <text x="604.0" y="2276.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29.400000000000002" text-anchor="middle" font-weight="bold" fill="#111">F2</text>
@@ -1255,33 +1367,47 @@
 <rect x="28.1" y="47.9" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="51.8" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="54.3" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">INH</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="#111">CHAIN IN</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="#111">CHAIN OUT</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">CHAIN</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">LATCH</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">3.3V</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="#111">CHAIN IN</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">CHAIN OUT</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="#111">CHAIN</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="#111">LATCH</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
 </g>
 <circle cx="604.0" cy="3256.0" r="28.0" stroke="#111" stroke-width="5" fill="white"/>
 <text x="604.0" y="3266.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29.400000000000002" text-anchor="middle" font-weight="bold" fill="#111">F3</text>
@@ -1454,60 +1580,88 @@
 <rect x="28.1" y="47.9" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="51.8" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
 <rect x="28.1" y="54.3" width="1.7" height="1.7" rx="0" stroke="#111" stroke-width="0.2" fill="white"/>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">VBAT</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">VBAT</text>
-<text x="82.4" y="10.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">VBAT</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">12V</text>
-<text x="3.5" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">12V</text>
-<text x="82.4" y="17.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">12V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">9V</text>
-<text x="3.5" y="18.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">9V</text>
-<text x="82.4" y="24.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">9V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">5V</text>
-<text x="3.5" y="22.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">5V</text>
-<text x="82.4" y="31.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">5V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">3.3V</text>
-<text x="3.5" y="13.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">3.3V</text>
-<text x="82.4" y="38.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">3.3V</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">GND</text>
-<text x="3.5" y="8.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">GND</text>
-<text x="82.4" y="45.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">GND</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">IN1</text>
-<text x="9.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">IN2</text>
-<text x="16.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">IN3</text>
-<text x="23.0" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">OUT</text>
-<text x="91.5" y="4.7" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.83" stroke-linejoin="round">INH</text>
-<text x="3.5" y="18.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.6" text-anchor="middle" font-weight="normal" fill="#111">INH</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.71" stroke-linejoin="round">CHAIN IN</text>
-<text x="9.0" y="51.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="middle" font-weight="normal" fill="#111">CHAIN IN</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.67" stroke-linejoin="round">CHAIN OUT</text>
-<text x="64.2" y="52.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.08" text-anchor="end" font-weight="normal" fill="#111">CHAIN OUT</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.71" stroke-linejoin="round">CHAIN</text>
-<text x="31.8" y="69.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">CHAIN</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.71" stroke-linejoin="round">LATCH</text>
-<text x="31.8" y="74.9" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.21" text-anchor="end" font-weight="normal" fill="#111">LATCH</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP1</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP2</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP3</text>
-<text x="34.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP4</text>
-<text x="39.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.62" stroke-linejoin="round">JP6</text>
-<text x="29.0" y="66.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.9500000000000002" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">VBAT</text>
+<text x="-0.7" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">12V</text>
+<text x="-0.7" y="13.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">9V</text>
+<text x="-0.7" y="17.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">5V</text>
+<text x="-0.7" y="22.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="14.3" y="8.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="14.3" y="13.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">INH</text>
+<text x="14.3" y="18.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">VBAT</text>
+<text x="-0.7" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">12V</text>
+<text x="-0.7" y="38.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">9V</text>
+<text x="-0.7" y="42.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">5V</text>
+<text x="-0.7" y="47.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="14.3" y="33.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="14.3" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">INH</text>
+<text x="14.3" y="43.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">VBAT</text>
+<text x="-0.7" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">12V</text>
+<text x="-0.7" y="63.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">9V</text>
+<text x="-0.7" y="67.8" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.69" stroke-linejoin="round">5V</text>
+<text x="-0.7" y="72.6" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.15" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="14.3" y="58.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">GND</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="14.3" y="63.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">3.3V</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">INH</text>
+<text x="14.3" y="68.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="start" font-weight="normal" fill="#111">INH</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">IN1</text>
+<text x="8.5" y="4.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN1</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">IN2</text>
+<text x="8.5" y="29.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN2</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">IN3</text>
+<text x="8.5" y="52.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">IN3</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">VBAT</text>
+<text x="79.6" y="10.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">VBAT</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">12V</text>
+<text x="79.6" y="17.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">12V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">9V</text>
+<text x="79.6" y="24.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">9V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">5V</text>
+<text x="79.6" y="31.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">5V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">3.3V</text>
+<text x="79.6" y="38.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">3.3V</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.66" stroke-linejoin="round">GND</text>
+<text x="79.6" y="45.2" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.05" text-anchor="end" font-weight="normal" fill="#111">GND</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="white" stroke="white" stroke-width="0.75" stroke-linejoin="round">OUT</text>
+<text x="88.7" y="6.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.35" text-anchor="middle" font-weight="bold" fill="#111">OUT</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="white" stroke="white" stroke-width="0.43" stroke-linejoin="round">CHAIN IN</text>
+<text x="25.1" y="50.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="end" font-weight="normal" fill="#111">CHAIN IN</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">CHAIN OUT</text>
+<text x="88.5" y="55.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">CHAIN OUT</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.43" stroke-linejoin="round">CHAIN</text>
+<text x="34.0" y="43.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" text-anchor="middle" font-weight="normal" fill="#111">CHAIN</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">LATCH</text>
+<text x="43.0" y="48.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="start" font-weight="normal" fill="#111">LATCH</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">JP1</text>
+<text x="34.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP1</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">JP2</text>
+<text x="39.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP2</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.50" stroke-linejoin="round">JP5</text>
+<text x="29.0" y="40.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.55" text-anchor="middle" font-weight="normal" fill="#111">JP5</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.46" stroke-linejoin="round">JP6</text>
+<text x="44.3" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP6</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.46" stroke-linejoin="round">JP3</text>
+<text x="47.6" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP3</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="white" stroke="white" stroke-width="0.46" stroke-linejoin="round">JP4</text>
+<text x="50.9" y="54.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.45" text-anchor="middle" font-weight="normal" fill="#111">JP4</text>
 </g>
 <circle cx="604.0" cy="3256.0" r="28.0" stroke="#111" stroke-width="5" fill="white"/>
 <text x="604.0" y="3266.1" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29.400000000000002" text-anchor="middle" font-weight="bold" fill="#111">F3</text>
