@@ -12,7 +12,7 @@ def header(y=70):
     yy = y + 135
     poly([(x0, yy), (x0+60, yy), (x0+80, yy-30), (x0+105, yy+45), (x0+130, yy-70), (x0+155, yy+60), (x0+175, yy-20), (x0+195, yy), (x0+330, yy)], sw=7)
     text(90, y+225, "FOR FLATLINER · 3 INPUT · 3 MODE · REV 1.0", size=34, anchor="start")
-    combiner(W-90-98*3.2, y+8, 3.0)
+    combiner(W-90-C_W*3.2, y+8, 3.0)
     return y + 270
 
 def start_svg(H):
@@ -39,7 +39,7 @@ def step0(y):
     base = y + 120
     # combiner
     combiner(170, base+40, 4.2)
-    qty(170+98*4.2+30, base+40+C_H*4.2/2+16, "×1")
+    qty(170+C_W*4.2+30, base+40+C_H*4.2/2+16, "×1")
     # flatliner
     flatliner(760, base+120, 4.6)
     qty(760+74*4.6+25, base+120+35.8*4.6/2+16, "×3")
@@ -75,7 +75,7 @@ def step1(y):
     return yy
 
 def page1():
-    H = 3900
+    H = 4170
     start_svg(H)
     y = header()
     hline(y)
@@ -109,7 +109,7 @@ def mode_panel(x, y, w, caps, icon):
     # whole combiner small + jumper closeup
     cs = 5.2
     combiner(x + 40, y + 40, cs, caps=caps)
-    jx = x + 40 + 98*cs + 130
+    jx = x + 40 + C_W*cs + 130
     jumper_closeup(jx + 80, y + 120, 13, caps)
     icon(jx + 80, y + 420)
     return y + 40 + C_H*cs
@@ -279,7 +279,7 @@ def step4(y):
     return yb + 50
 
 def page3():
-    H = 3400
+    H = 3520
     start_svg(H)
     y = 40
     y = step4(y)
@@ -336,7 +336,7 @@ def hot_panel(x, y, caps, rows, s_f=5.0, cs=6.0):
             check(px + 65, fy - 14, s=1.4)
         elif m == "no":
             cross(px + 65, fy - 14, s=1.3)
-    jx = cx + 98*cs + 110
+    jx = cx + C_W*cs + 110
     jumper_closeup(jx + 90, cy + C_H*cs/2 - 70, 14, caps)
     if len(caps) == 6:
         jumper_closeup(jx + 90, cy + C_H*cs/2 + 170, 14, caps)

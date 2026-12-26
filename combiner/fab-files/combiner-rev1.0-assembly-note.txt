@@ -5,7 +5,7 @@ Mounting holes:   4x symmetric M3 (3.2 mm NPTH) corner holes at (4.5, 4.5), (89.
 Finish:           lead-free HASL or ENIG
 Solder mask:      green, both sides
 Silkscreen:       white, both sides
-Assembly:         all SMD on top (F.Cu). No bottom SMD. 97 fitted placements/board (90 SMD + 7 THT; 14 THT joints/board: 6x 1x2 headers + 1x C10 supercap). 6 boards = 582 placements (< 600 tier), 84 THT joints (<= 100 tier). JP7 LED EN is a copper solder jumper, not a fitted part.
+Assembly:         all SMD on top (F.Cu). No bottom SMD. 97 fitted placements/board (90 SMD + 7 THT; 14 THT joints/board: 6x 1x2 headers + 1x C10 supercap). Fits PCBWay's $29 assembly tier up to 6 boards. JP7 LED EN is a copper solder jumper, not a fitted part.
 
 5 V and 3.3 V hold-up (single Eaton 5 F supercap) + eFuse & TVS safety protection:
   C10 is Eaton PHV-5R4H505-R (5.4 V, 5.0 F, 70 mOhm max ESR @ 100 Hz, horizontal THT, 32.5x21.3x11.0 mm max, P=5.3 mm, DigiKey 283-4190-ND), fitted on HOLD_CAP -> GND. Do not reflow-solder C10; wave-solder or hand-solder per Eaton Technical Data 4403.

@@ -47,6 +47,6 @@ The sheet is drawn from the 94.0 × 88.0 mm layout, including the U12 eFuse and 
 - An eFuse limits short-circuit discharge from the supercapacitor.
 - TVS clamps protect `5V_OUT` and `3V3_OUT` from overvoltage.
 - Do not reflow-solder `C10`. Wave-solder or hand-solder `C10`.
-- PCBWay $29 tier counts at 6 boards: 97 fitted parts/board (90 SMD + 7 THT; 582 total < 600), 14 THT joints/board (84 total ≤ 100).
+- 97 fitted parts/board (90 SMD, 7 THT; 14 THT joints/board) — fits PCBWay's $29 assembly tier up to 6 boards.
 
 See [docs/DESIGN_NOTES.md](docs/DESIGN_NOTES.md) for the hold-up and safety calculations. See [fab-files/](fab-files/) for the Gerbers, BOM, and CPL.

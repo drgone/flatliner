@@ -44,17 +44,52 @@ CJUMP = {}
 for ref in ["JP1","JP2","JP3","JP4","JP5","JP6"]:
     CJUMP[ref] = (padpos(cfps, ref, "1"), padpos(cfps, ref, "2"))
 CHOLES = [(mm(cfps[r].GetPosition().x), mm(cfps[r].GetPosition().y), 3.2) for r in ("H1","H2","H3","H4")]
-CZIP = []  # Z1-Z6 strain-relief holes removed
-# C10 and C14 are the CAP-XX DMF prismatic bodies, horizontal along the bottom strip
-CC10 = (20.5, 63.1, 30.0, 14.0)
-CC14 = (62.2, 63.1, 30.0, 14.0)
+# Strap / zip-tie slots are internal Edge.Cuts cutouts (x0, y0, x1, y1), read from the board
+def slot_boxes(b):
+    # group Edge.Cuts segments into loops by connectivity, skip the outer outline (largest loop)
+    segs = [d for d in b.GetDrawings() if d.GetLayer() == pcbnew.Edge_Cuts]
+    parent = list(range(len(segs)))
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]; i = parent[i]
+        return i
+    ends = []
+    for d in segs:
+        pts = [d.GetStart(), d.GetEnd()]
+        ends.append([(round(mm(p.x),2), round(mm(p.y),2)) for p in pts])
+    for i in range(len(segs)):
+        for j in range(i+1, len(segs)):
+            if set(ends[i]) & set(ends[j]):
+                parent[find(i)] = find(j)
+    groups = {}
+    for i, d in enumerate(segs):
+        groups.setdefault(find(i), []).append(d)
+    boxes = []
+    for g in groups.values():
+        xs0 = min(mm(d.GetBoundingBox().GetLeft()) for d in g); ys0 = min(mm(d.GetBoundingBox().GetTop()) for d in g)
+        xs1 = max(mm(d.GetBoundingBox().GetRight()) for d in g); ys1 = max(mm(d.GetBoundingBox().GetBottom()) for d in g)
+        boxes.append((xs0, ys0, xs1, ys1))
+    boxes.sort(key=lambda b_: (b_[2]-b_[0])*(b_[3]-b_[1]))
+    return boxes[:-1]  # drop outer outline
+CSLOTS = slot_boxes(cb)
+# C10 is the single Eaton PHV-5R4H505-R horizontal supercap; body from its F.Fab outline, leads to pads 1 (+) and 2 (-)
+def _fab_box(fp):
+    xs0=ys0=1e9; xs1=ys1=-1e9
+    for it in fp.GraphicalItems():
+        if it.GetLayer() == pcbnew.F_Fab and not isinstance(it, pcbnew.PCB_TEXT):
+            bb = it.GetBoundingBox()
+            xs0=min(xs0, mm(bb.GetLeft())); ys0=min(ys0, mm(bb.GetTop()))
+            xs1=max(xs1, mm(bb.GetRight())); ys1=max(ys1, mm(bb.GetBottom()))
+    return (xs0, ys0, xs1-xs0, ys1-ys0)
+CC10 = _fab_box(cfps["C10"])
+CC10P = {p.GetNumber(): (mm(p.GetPosition().x), mm(p.GetPosition().y)) for p in cfps["C10"].Pads()}
 CBIG = []  # big SMD parts outlines for a hint of realism
 for ref in ["D1","D2","D3","D4","D5","D6"]:
     fp = cfps[ref]; x, y = mm(fp.GetPosition().x), mm(fp.GetPosition().y)
     CBIG.append((x-3.9, y-3.6, 7.8, 7.2))
 CLED = [(mm(cfps[f"D{i}"].GetPosition().x), mm(cfps[f"D{i}"].GetPosition().y)) for i in list(range(7,12))+[16,17,18]]
 CJP7 = (mm(cfps["JP7"].GetPosition().x), mm(cfps["JP7"].GetPosition().y))
-CSILKBOX = [(25.8,45.5,42.2,61.4)]
+CSILKBOX = [(25.72,45.42,42.28,60.93)]  # jumper block silk box
 
 # FLATLINER: outline x 100..174, y 105.6..141.4 (chamfered corners), normalize
 FX0, FY0 = 100.0, 105.6
@@ -143,13 +178,21 @@ def combiner(ox, oy, s, caps=None, labels=True, detail=True, hl=None, faint_caps
     caps = caps or {}
     group(f"translate({ox:.1f} {oy:.1f}) scale({s})")
     rect(0,0,C_W,C_H, sw=4/s*1.0 if s>0 else 3, rx=3.0)
-    for (x,y,d) in CHOLES + CZIP:
+    for (x,y,d) in CHOLES:
         circle(x,y,d/2, sw=2.5/s)
-    # hold-up pair C10 + C14
-    rect(CC10[0], CC10[1], CC10[2], CC10[3], sw=2.5/s, rx=0.6)
-    text(CC10[0]+CC10[2]/2, CC10[1]+CC10[3]/2, "C10", size=2.2, anchor="middle")
-    rect(CC14[0], CC14[1], CC14[2], CC14[3], sw=2.5/s, rx=0.6)
-    text(CC14[0]+CC14[2]/2, CC14[1]+CC14[3]/2, "C14", size=2.2, anchor="middle")
+    # strap / zip-tie slots (obround cutouts)
+    for (x0,y0,x1,y1) in CSLOTS:
+        rect(x0, y0, x1-x0, y1-y0, sw=2.2/s, rx=min(x1-x0, y1-y0)/2)
+    # single hold-up supercap C10 (Eaton PHV-5R4H505-R) with its two leads
+    bx, by, bw, bh = CC10
+    for num, (px, py) in CC10P.items():
+        line(bx+bw, py, px, py, w=2.2/s)
+        circle(px, py, 0.75, sw=1.6/s, fill="white")
+    rect(bx, by, bw, bh, sw=2.5/s, rx=0.6, fill="white")
+    text(bx+bw/2, by+bh/2 + 0.8, "C10", size=2.2, anchor="middle")
+    if CC10P:
+        text(CC10P["1"][0] + 1.6, CC10P["1"][1] - 1.4, "+", size=2.0)
+        text(CC10P["2"][0] + 1.6, CC10P["2"][1] + 2.6, "−", size=2.0)
     if detail:
         for (x,y,w,h) in CBIG: rect(x,y,w,h, sw=2/s)
         for (x,y) in CLED: rect(x-0.8,y-0.4,1.6,0.8, sw=1.5/s)
@@ -187,24 +230,26 @@ def combiner(ox, oy, s, caps=None, labels=True, detail=True, hl=None, faint_caps
                 text(14.35, y + fs*0.36, rows_lbl[row], size=fs, anchor="start")
             ix, iy = CPAD[col + "_INH"]
             text(14.35, iy + fs*0.36, "INH", size=fs, anchor="start")
-        for col, yy in (("IN1", 4.05), ("IN2", 29.15), ("IN3", 52.05)):
-            text(8.5, yy, col, size=2.35, weight="bold")
+        # IN1/IN2/IN3 titles sit at the top-left inside each input silk box (silk centres)
+        for col, yy in (("IN1", 9.05), ("IN2", 33.3), ("IN3", 58.3)):
+            text(5.5, yy, col, size=1.7, weight="bold")
         for row in ROWS:
             x, y = CPAD[("OUT", row)]
             text(79.6, y + fs*0.36, rows_lbl[row], size=fs, anchor="end")
         text(88.7, 6.55, "OUT", size=2.35, weight="bold")
-        text(25.1, 50.55, "CHAIN IN", size=1.35, anchor="end")
-        text(88.5, 55.55, "CHAIN OUT", size=1.55)
-        # Jumper block silk is x 25.7-42.3, y 41.4-57.5. C10 starts at y 59.1.
-        text(34.0, 43.55, "CHAIN", size=1.35)
+        text(22.6, 55.6, "CHAIN IN", size=1.25)  # above the CHAIN IN pad (22.6, 58.0), left of the jumper box
+        text(88.5, 59.5, "CHAIN", size=1.55)  # silk "CHAIN" below the CHAIN OUT pad (88.5, 55.5)
+        # Jumper block silk box is x 25.72-42.28, y 45.42-60.93. C10 starts at y 61.15.
+        text(34.0, 47.6, "CHAIN", size=1.35)
         text(43.05, 48.15, "LATCH", size=1.55, anchor="start")
         for ref, (p1, p2) in CJUMP.items():
             cx = (p1[0] + p2[0]) / 2
-            if p1[1] < 50:
-                text(cx, 40.55, ref, size=1.55)
-        # LATCH-row refs sit to the right of the silk box, clear of C10 (top y 59.1)
-        for ref, xx in (("JP6", 44.3), ("JP3", 47.6), ("JP4", 50.9)):
-            text(xx, 54.55, ref, size=1.45)
+            if p1[1] < 54:
+                text(cx, 44.3, ref, size=1.45)
+        # LATCH-row refs sit in the gap between the CHAIN row and the LATCH row, one per column
+        for ref, (p1, p2) in CJUMP.items():
+            if p1[1] >= 50:
+                text((p1[0] + p2[0]) / 2, 55.35, ref, size=1.2)
     if hl:
         for k in hl:
             x,y = CPAD[k]
