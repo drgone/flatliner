@@ -1,0 +1,787 @@
+{
+ "J1": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN1_VBAT",
+  "nets": {
+   "1": "IN1_VBAT"
+  }
+ },
+ "J2": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN1_12V",
+  "nets": {
+   "1": "IN1_12V"
+  }
+ },
+ "J3": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN1_9V",
+  "nets": {
+   "1": "IN1_9V"
+  }
+ },
+ "J4": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN1_5V",
+  "nets": {
+   "1": "IN1_5V"
+  }
+ },
+ "J5": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN1_3V3",
+  "nets": {
+   "1": "IN1_3V3"
+  }
+ },
+ "J6": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN1_GND",
+  "nets": {
+   "1": "GND"
+  }
+ },
+ "J7": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN2_VBAT",
+  "nets": {
+   "1": "IN2_VBAT"
+  }
+ },
+ "J8": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN2_12V",
+  "nets": {
+   "1": "IN2_12V"
+  }
+ },
+ "J9": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN2_9V",
+  "nets": {
+   "1": "IN2_9V"
+  }
+ },
+ "J10": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN2_5V",
+  "nets": {
+   "1": "IN2_5V"
+  }
+ },
+ "J11": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN2_3V3",
+  "nets": {
+   "1": "IN2_3V3"
+  }
+ },
+ "J12": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN2_GND",
+  "nets": {
+   "1": "GND"
+  }
+ },
+ "J13": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN2_INH",
+  "nets": {
+   "1": "IN2_INH"
+  }
+ },
+ "J14": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN3_VBAT",
+  "nets": {
+   "1": "IN3_VBAT"
+  }
+ },
+ "J15": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN3_12V",
+  "nets": {
+   "1": "IN3_12V"
+  }
+ },
+ "J16": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN3_9V",
+  "nets": {
+   "1": "IN3_9V"
+  }
+ },
+ "J17": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN3_5V",
+  "nets": {
+   "1": "IN3_5V"
+  }
+ },
+ "J18": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN3_3V3",
+  "nets": {
+   "1": "IN3_3V3"
+  }
+ },
+ "J19": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN3_GND",
+  "nets": {
+   "1": "GND"
+  }
+ },
+ "J20": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "IN3_INH",
+  "nets": {
+   "1": "IN3_INH"
+  }
+ },
+ "J21": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "VBAT_OUT",
+  "nets": {
+   "1": "VBAT_OUT"
+  }
+ },
+ "J22": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "12V_OUT",
+  "nets": {
+   "1": "12V_OUT"
+  }
+ },
+ "J23": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "9V_OUT",
+  "nets": {
+   "1": "9V_OUT"
+  }
+ },
+ "J24": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "5V_OUT",
+  "nets": {
+   "1": "5V_OUT"
+  }
+ },
+ "J25": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "3V3_OUT",
+  "nets": {
+   "1": "3V3_OUT"
+  }
+ },
+ "J26": {
+  "fp": "ORC:WirePad_16AWG",
+  "value": "GND_OUT",
+  "nets": {
+   "1": "GND"
+  }
+ },
+ "D1": {
+  "fp": "Diode_SMD:D_SMC",
+  "value": "SSC54-M3",
+  "nets": {
+   "2": "IN1_VBAT",
+   "1": "VBAT_OUT"
+  }
+ },
+ "D2": {
+  "fp": "Diode_SMD:D_SMC",
+  "value": "SSC54-M3",
+  "nets": {
+   "2": "IN1_VBAT",
+   "1": "VBAT_OUT"
+  }
+ },
+ "D3": {
+  "fp": "Diode_SMD:D_SMC",
+  "value": "SSC54-M3",
+  "nets": {
+   "2": "IN2_VBAT",
+   "1": "VBAT_OUT"
+  }
+ },
+ "D4": {
+  "fp": "Diode_SMD:D_SMC",
+  "value": "SSC54-M3",
+  "nets": {
+   "2": "IN2_VBAT",
+   "1": "VBAT_OUT"
+  }
+ },
+ "D5": {
+  "fp": "Diode_SMD:D_SMC",
+  "value": "SSC54-M3",
+  "nets": {
+   "2": "IN3_VBAT",
+   "1": "VBAT_OUT"
+  }
+ },
+ "D6": {
+  "fp": "Diode_SMD:D_SMC",
+  "value": "SSC54-M3",
+  "nets": {
+   "2": "IN3_VBAT",
+   "1": "VBAT_OUT"
+  }
+ },
+ "U1": {
+  "fp": "Package_TO_SOT_SMD:SOT-23-6",
+  "value": "LM74700QDBVRQ1",
+  "nets": {
+   "6": "IN1_12V",
+   "5": "G_IN1_12V",
+   "4": "12V_OUT",
+   "2": "GND",
+   "1": "VCAP_IN1_12V",
+   "3": "IN1_12V"
+  }
+ },
+ "Q1": {
+  "fp": "Package_SON:Texas_DQK",
+  "value": "CSD17571Q2",
+  "nets": {
+   "1": "12V_OUT",
+   "2": "12V_OUT",
+   "5": "12V_OUT",
+   "6": "12V_OUT",
+   "8": "12V_OUT",
+   "3": "G_IN1_12V",
+   "4": "IN1_12V",
+   "7": "IN1_12V"
+  }
+ },
+ "C1": {
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "value": "100nF 25V",
+  "nets": {
+   "1": "VCAP_IN1_12V",
+   "2": "IN1_12V"
+  }
+ },
+ "U2": {
+  "fp": "Package_TO_SOT_SMD:SOT-23-6",
+  "value": "LM74700QDBVRQ1",
+  "nets": {
+   "6": "IN2_12V",
+   "5": "G_IN2_12V",
+   "4": "12V_OUT",
+   "2": "GND",
+   "1": "VCAP_IN2_12V",
+   "3": "IN2_12V"
+  }
+ },
+ "Q2": {
+  "fp": "Package_SON:Texas_DQK",
+  "value": "CSD17571Q2",
+  "nets": {
+   "1": "12V_OUT",
+   "2": "12V_OUT",
+   "5": "12V_OUT",
+   "6": "12V_OUT",
+   "8": "12V_OUT",
+   "3": "G_IN2_12V",
+   "4": "IN2_12V",
+   "7": "IN2_12V"
+  }
+ },
+ "C2": {
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "value": "100nF 25V",
+  "nets": {
+   "1": "VCAP_IN2_12V",
+   "2": "IN2_12V"
+  }
+ },
+ "U3": {
+  "fp": "Package_TO_SOT_SMD:SOT-23-6",
+  "value": "LM74700QDBVRQ1",
+  "nets": {
+   "6": "IN3_12V",
+   "5": "G_IN3_12V",
+   "4": "12V_OUT",
+   "2": "GND",
+   "1": "VCAP_IN3_12V",
+   "3": "IN3_12V"
+  }
+ },
+ "Q3": {
+  "fp": "Package_SON:Texas_DQK",
+  "value": "CSD17571Q2",
+  "nets": {
+   "1": "12V_OUT",
+   "2": "12V_OUT",
+   "5": "12V_OUT",
+   "6": "12V_OUT",
+   "8": "12V_OUT",
+   "3": "G_IN3_12V",
+   "4": "IN3_12V",
+   "7": "IN3_12V"
+  }
+ },
+ "C3": {
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "value": "100nF 25V",
+  "nets": {
+   "1": "VCAP_IN3_12V",
+   "2": "IN3_12V"
+  }
+ },
+ "U4": {
+  "fp": "Package_TO_SOT_SMD:SOT-23-6",
+  "value": "LM74700QDBVRQ1",
+  "nets": {
+   "6": "IN1_9V",
+   "5": "G_IN1_9V",
+   "4": "9V_OUT",
+   "2": "GND",
+   "1": "VCAP_IN1_9V",
+   "3": "IN1_9V"
+  }
+ },
+ "Q4": {
+  "fp": "Package_SON:Texas_DQK",
+  "value": "CSD17571Q2",
+  "nets": {
+   "1": "9V_OUT",
+   "2": "9V_OUT",
+   "5": "9V_OUT",
+   "6": "9V_OUT",
+   "8": "9V_OUT",
+   "3": "G_IN1_9V",
+   "4": "IN1_9V",
+   "7": "IN1_9V"
+  }
+ },
+ "C4": {
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "value": "100nF 25V",
+  "nets": {
+   "1": "VCAP_IN1_9V",
+   "2": "IN1_9V"
+  }
+ },
+ "U5": {
+  "fp": "Package_TO_SOT_SMD:SOT-23-6",
+  "value": "LM74700QDBVRQ1",
+  "nets": {
+   "6": "IN2_9V",
+   "5": "G_IN2_9V",
+   "4": "9V_OUT",
+   "2": "GND",
+   "1": "VCAP_IN2_9V",
+   "3": "IN2_9V"
+  }
+ },
+ "Q5": {
+  "fp": "Package_SON:Texas_DQK",
+  "value": "CSD17571Q2",
+  "nets": {
+   "1": "9V_OUT",
+   "2": "9V_OUT",
+   "5": "9V_OUT",
+   "6": "9V_OUT",
+   "8": "9V_OUT",
+   "3": "G_IN2_9V",
+   "4": "IN2_9V",
+   "7": "IN2_9V"
+  }
+ },
+ "C5": {
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "value": "100nF 25V",
+  "nets": {
+   "1": "VCAP_IN2_9V",
+   "2": "IN2_9V"
+  }
+ },
+ "U6": {
+  "fp": "Package_TO_SOT_SMD:SOT-23-6",
+  "value": "LM74700QDBVRQ1",
+  "nets": {
+   "6": "IN3_9V",
+   "5": "G_IN3_9V",
+   "4": "9V_OUT",
+   "2": "GND",
+   "1": "VCAP_IN3_9V",
+   "3": "IN3_9V"
+  }
+ },
+ "Q6": {
+  "fp": "Package_SON:Texas_DQK",
+  "value": "CSD17571Q2",
+  "nets": {
+   "1": "9V_OUT",
+   "2": "9V_OUT",
+   "5": "9V_OUT",
+   "6": "9V_OUT",
+   "8": "9V_OUT",
+   "3": "G_IN3_9V",
+   "4": "IN3_9V",
+   "7": "IN3_9V"
+  }
+ },
+ "C6": {
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "value": "100nF 25V",
+  "nets": {
+   "1": "VCAP_IN3_9V",
+   "2": "IN3_9V"
+  }
+ },
+ "U7": {
+  "fp": "Package_TO_SOT_SMD:SOT-23-6",
+  "value": "LM74700QDBVRQ1",
+  "nets": {
+   "6": "IN1_5V",
+   "5": "G_IN1_5V",
+   "4": "5V_OUT",
+   "2": "GND",
+   "1": "VCAP_IN1_5V",
+   "3": "IN1_5V"
+  }
+ },
+ "Q7": {
+  "fp": "Package_TO_SOT_SMD:TDSON-8-1",
+  "value": "CSD17576Q5B",
+  "nets": {
+   "1": "IN1_5V",
+   "2": "IN1_5V",
+   "3": "IN1_5V",
+   "4": "G_IN1_5V",
+   "5": "5V_OUT"
+  }
+ },
+ "C7": {
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "value": "100nF 25V",
+  "nets": {
+   "1": "VCAP_IN1_5V",
+   "2": "IN1_5V"
+  }
+ },
+ "U8": {
+  "fp": "Package_TO_SOT_SMD:SOT-23-6",
+  "value": "LM74700QDBVRQ1",
+  "nets": {
+   "6": "IN2_5V",
+   "5": "G_IN2_5V",
+   "4": "5V_OUT",
+   "2": "GND",
+   "1": "VCAP_IN2_5V",
+   "3": "IN2_5V"
+  }
+ },
+ "Q8": {
+  "fp": "Package_TO_SOT_SMD:TDSON-8-1",
+  "value": "CSD17576Q5B",
+  "nets": {
+   "1": "IN2_5V",
+   "2": "IN2_5V",
+   "3": "IN2_5V",
+   "4": "G_IN2_5V",
+   "5": "5V_OUT"
+  }
+ },
+ "C8": {
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "value": "100nF 25V",
+  "nets": {
+   "1": "VCAP_IN2_5V",
+   "2": "IN2_5V"
+  }
+ },
+ "U9": {
+  "fp": "Package_TO_SOT_SMD:SOT-23-6",
+  "value": "LM74700QDBVRQ1",
+  "nets": {
+   "6": "IN3_5V",
+   "5": "G_IN3_5V",
+   "4": "5V_OUT",
+   "2": "GND",
+   "1": "VCAP_IN3_5V",
+   "3": "IN3_5V"
+  }
+ },
+ "Q9": {
+  "fp": "Package_TO_SOT_SMD:TDSON-8-1",
+  "value": "CSD17576Q5B",
+  "nets": {
+   "1": "IN3_5V",
+   "2": "IN3_5V",
+   "3": "IN3_5V",
+   "4": "G_IN3_5V",
+   "5": "5V_OUT"
+  }
+ },
+ "C9": {
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "value": "100nF 25V",
+  "nets": {
+   "1": "VCAP_IN3_5V",
+   "2": "IN3_5V"
+  }
+ },
+ "U10": {
+  "fp": "ORC:SOT-5X3-8_DRL",
+  "value": "LM66200DRLR",
+  "nets": {
+   "3": "IN1_3V3",
+   "6": "IN2_3V3",
+   "4": "GND",
+   "2": "3V3_MID",
+   "7": "3V3_MID",
+   "1": "GND",
+   "5": "GND",
+   "8": null
+  }
+ },
+ "U11": {
+  "fp": "ORC:SOT-5X3-8_DRL",
+  "value": "LM66200DRLR",
+  "nets": {
+   "3": "IN3_3V3",
+   "6": "3V3_MID",
+   "4": "GND",
+   "2": "3V3_OUT",
+   "7": "3V3_OUT",
+   "1": "GND",
+   "5": "GND",
+   "8": null
+  }
+ },
+ "C10": {
+  "fp": "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm",
+  "value": "100000uF 6.3V",
+  "nets": {
+   "1": "5V_OUT",
+   "2": "GND"
+  }
+ },
+ "JP1": {
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "value": "INH LINK 1-2",
+  "nets": {
+   "1": "IN1_3V3",
+   "2": "IN2_INH"
+  }
+ },
+ "JP2": {
+  "fp": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+  "value": "INH LINK 2-3",
+  "nets": {
+   "1": "IN2_3V3",
+   "2": "IN3_INH"
+  }
+ },
+ "R1": {
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "value": "4k7",
+  "nets": {
+   "1": "VBAT_OUT",
+   "2": "LED_VBAT"
+  }
+ },
+ "D7": {
+  "fp": "LED_SMD:LED_0603_1608Metric",
+  "value": "green",
+  "nets": {
+   "2": "LED_VBAT",
+   "1": "GND"
+  }
+ },
+ "R2": {
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "value": "4k7",
+  "nets": {
+   "1": "12V_OUT",
+   "2": "LED_12V"
+  }
+ },
+ "D8": {
+  "fp": "LED_SMD:LED_0603_1608Metric",
+  "value": "green",
+  "nets": {
+   "2": "LED_12V",
+   "1": "GND"
+  }
+ },
+ "R3": {
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "value": "3k3",
+  "nets": {
+   "1": "9V_OUT",
+   "2": "LED_9V"
+  }
+ },
+ "D9": {
+  "fp": "LED_SMD:LED_0603_1608Metric",
+  "value": "green",
+  "nets": {
+   "2": "LED_9V",
+   "1": "GND"
+  }
+ },
+ "R4": {
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "value": "1k5",
+  "nets": {
+   "1": "5V_OUT",
+   "2": "LED_5V"
+  }
+ },
+ "D10": {
+  "fp": "LED_SMD:LED_0603_1608Metric",
+  "value": "green",
+  "nets": {
+   "2": "LED_5V",
+   "1": "GND"
+  }
+ },
+ "R5": {
+  "fp": "Resistor_SMD:R_0603_1608Metric",
+  "value": "680R",
+  "nets": {
+   "1": "3V3_OUT",
+   "2": "LED_3V3"
+  }
+ },
+ "D11": {
+  "fp": "LED_SMD:LED_0603_1608Metric",
+  "value": "green",
+  "nets": {
+   "2": "LED_3V3",
+   "1": "GND"
+  }
+ },
+ "#FLG01": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "GND"
+  }
+ },
+ "#FLG02": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "3V3_MID"
+  }
+ },
+ "#FLG03": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN1_VBAT"
+  }
+ },
+ "#FLG04": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN2_VBAT"
+  }
+ },
+ "#FLG05": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN3_VBAT"
+  }
+ },
+ "#FLG06": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN1_12V"
+  }
+ },
+ "#FLG07": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN2_12V"
+  }
+ },
+ "#FLG08": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN3_12V"
+  }
+ },
+ "#FLG09": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN1_9V"
+  }
+ },
+ "#FLG010": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN2_9V"
+  }
+ },
+ "#FLG011": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN3_9V"
+  }
+ },
+ "#FLG012": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN1_5V"
+  }
+ },
+ "#FLG013": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN2_5V"
+  }
+ },
+ "#FLG014": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN3_5V"
+  }
+ },
+ "#FLG015": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN1_3V3"
+  }
+ },
+ "#FLG016": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN2_3V3"
+  }
+ },
+ "#FLG017": {
+  "fp": "",
+  "value": "PWR_FLAG",
+  "nets": {
+   "1": "IN3_3V3"
+  }
+ },
+ "#PWR01": {
+  "fp": "",
+  "value": "GND",
+  "nets": {
+   "1": "GND"
+  }
+ }
+}

@@ -1,0 +1,46 @@
+(version 1)
+
+(rule "PCBWay 4L 1oz min track"
+  (constraint track_width (min 0.15mm))
+)
+
+(rule "PWR_VBAT min width 2.4mm"
+  (condition "A.NetClass == 'PWR_VBAT' || A.NetClass == 'PWR_VBAT_PLANE'")
+  (constraint track_width (min 2.4mm))
+)
+
+(rule "PWR_5V min width 2.0mm"
+  (condition "A.NetClass == 'PWR_5V'")
+  (constraint track_width (min 2.0mm))
+)
+
+# TI LM74700-Q1 datasheet (SLVSFD7D, Sec 6.5): ANODE/CATHODE sense/bias IQ <= 80 uA typ (120 uA max).
+# Local 0.30 mm sense taps to U7-U9 / C7-C9 carry < 1 mA; main 4 A 5V current stays on In2.Cu / B.Cu zones (>= 2.04 mm outer / 5.30 mm inner).
+(rule "LM74700 5V sense tap U7-U9"
+  (priority 10)
+  (condition "A.NetClass == 'PWR_5V' && A.insideArea('SENSE_5V_LANE')")
+  (constraint track_width (min 0.3mm))
+)
+
+# Status LED current-limit resistor feeds (R1: VBAT_OUT -> D7, ~2 mA; R4: 5V_OUT -> D10, ~2 mA).
+(rule "LED power feeds R1 R4"
+  (priority 10)
+  (condition "(A.NetClass == 'PWR_VBAT' || A.NetClass == 'PWR_5V') && A.insideArea('LED_FEEDS')")
+  (constraint track_width (min 0.3mm))
+)
+
+(rule "PWR_12V_9V min width 0.3mm"
+  (condition "A.NetClass == 'PWR_12V_9V'")
+  (constraint track_width (min 0.3mm))
+)
+
+(rule "PWR_3V3 min width 0.3mm"
+  (condition "A.NetClass == 'PWR_3V3'")
+  (constraint track_width (min 0.3mm))
+)
+
+# TI LM74700-Q1 datasheet (SLVSFD7D, Sec 6.5): GATE pull-up 11 uA typ (30 mA peak pull-down), VCAP charge pump uA-class.
+(rule "GATE_VCAP min width 0.2mm"
+  (condition "A.NetClass == 'GATE_VCAP'")
+  (constraint track_width (min 0.2mm))
+)

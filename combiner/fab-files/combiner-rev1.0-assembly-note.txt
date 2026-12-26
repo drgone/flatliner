@@ -1,0 +1,36 @@
+COMBINER REV 1.0 (for Flatliner) — assembly / fab note
+=====================================================
+Board:            94.0 mm x 88.0 mm, 4 layers, 1 oz copper all layers, FR-4
+Mounting holes:   4x symmetric M3 (3.2 mm NPTH) corner holes at (4.5, 4.5), (89.5, 4.5), (4.5, 83.5), (89.5, 83.5) mm (85.0 x 79.0 mm spacing)
+Finish:           lead-free HASL or ENIG
+Solder mask:      green, both sides
+Silkscreen:       white, both sides
+Assembly:         all SMD on top (F.Cu). No bottom SMD. 97 fitted placements/board (90 SMD + 7 THT; 14 THT joints/board: 6x 1x2 headers + 1x C10 supercap). Fits PCBWay's $29 assembly tier up to 6 boards. JP7 LED EN is a copper solder jumper, not a fitted part.
+
+5 V and 3.3 V hold-up (single Eaton 5 F supercap) + eFuse & TVS safety protection:
+  C10 is Eaton PHV-5R4H505-R (5.4 V, 5.0 F, 70 mOhm max ESR @ 100 Hz, horizontal THT, 32.5x21.3x11.0 mm max, P=5.3 mm, DigiKey 283-4190-ND), fitted on HOLD_CAP -> GND. Do not reflow-solder C10; wave-solder or hand-solder per Eaton Technical Data 4403.
+  Charge from 5V_OUT through R15 + R16 + R17, three Bourns CRM2512-FX-1R60ELF in series (4.80 ohm total).
+  Peak charge current is 1.03 A from a 5.0 V rail (DERIVED: 5.0 V / (4.80 + 0.07) ohm); peak power 1.69 W/resistor (< 2 W rating); RC tau = 24.4 s (~73 s to 95%).
+  Discharge back to 5V_OUT is through U12 TI TPS259470ARPWR (28.2 mOhm typ, always-on TRCB eFuse, QFN-10 2x2 mm RPW0010A, auto-retry):
+    - R18 = 604R 1% sets ILIM = 5.52 A typ (4.97-6.07 A), scalable fast-trip ~11 A in 500 ns.
+    - R19/R20 = 47k / 12.4k 1% sets OVLO = 5.75 V typ rising (5.22 V falling).
+    - R21 = 1M 1% pulls EN/UVLO to HOLD_CAP (satisfies TI >=350 kOhm spec; internal UVP 2.53 V).
+    - C15 = 100 nF local decoupling on U12 IN (HOLD_CAP -> GND).
+  3.3 V hold-up rail fed from 5V_OUT (post-U12):
+    - U14 = TI TLV75801PDBVR (SOT-23-5, 500 mA, 140 mV max dropout @ 500 mA, IQ = 25 uA typ, LCSC C2877852, DigiKey 296-TLV75801PDBVRCT-ND).
+    - R26 = 4.7k 1% / R27 = 1.0k 1% sets 3V3_HOLDUP = 3.135 V typ (3.05-3.22 V worst-case over 1% VFB + 1% R).
+    - C14 = 1 uF 16V X7R on U14 IN (5V_OUT); C16 = 1 uF 16V X7R on U14 OUT (3V3_HOLDUP); U14 EN tied to 5V_OUT.
+    - U13 = TI LM66200DRLR (SOT-5X3-8, 2.5 A, 40 mOhm typ Ron, reverse-blocking ideal-diode OR) selects higher of 3V3_IN_OR (U11 output, 3.30 V nominal from Flatliner) and 3V3_HOLDUP (3.135 V) onto 3V3_OUT. Zero fighting and zero backfeed during normal operation; seamless ride-through on handoff (~3.115 V typ @ 500 mA).
+  Rail overvoltage TVS clamps:
+    - D14 = Nexperia PTVS5V0S1UR,115 (SOD-123W, 5.0 V VRWM, 400 W) on 5V_OUT -> GND.
+    - D15 = Nexperia PTVS3V3S1UR,115 (SOD-123W, 3.3 V VRWM, 350 W) on 3V3_OUT -> GND.
+  The input LM74700 paths (Q7/Q8/Q9) block reverse current from 5V_OUT into IN1/2/3_5V.
+  CHAIN OUT stays sourced from IN1/2/3_5V through D12/D13 and is not fed by the hold-up cap.
+
+DNP / loose:
+  SHUNT_CHAIN  Wurth 60900213621 blue 2.54 mm shunt, qty 3, loose, user fit. DNP.
+  SHUNT_LATCH  Wurth 60900213521 red 2.54 mm shunt, qty 3, loose, user fit. DNP.
+  Wire pads J1-J29 are solder pads for 16 AWG wire, not placed parts.
+  Mounting holes H1-H4 (3.2 mm M3 NPTH) are DNP.
+
+JP7 LED EN: normally closed solder jumper from 5V_OUT to LED_GATE, driving four 2N7002E low-side switches (Q14-Q17) with R25 (1M) pull-down. Closed as built (all 8 status LEDs enabled). Cut the bridge for dark mode (0 mA LED draw, safe on 4S LiPo with zero LED reverse-bias). Re-bridge with solder. Not a BOM part.
