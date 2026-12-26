@@ -27326,7 +27326,7 @@
 			)
 		)
 	)
-	(gr_text "HOLD-UP"
+	(gr_text "5V HOLD-UP"
 		(at 76 48.05 0)
 		(layer "F.SilkS")
 		(uuid "4a42f6f2-bebc-46ad-92bc-422c99e7f07f")
@@ -27459,12 +27459,12 @@
 		)
 	)
 	(gr_text "3.3V HOLD-UP"
-		(at 79.2 63.6 0)
+		(at 78.2 63.6 0)
 		(layer "F.SilkS")
 		(uuid "9396c5d7-a28e-4e54-b404-7d00cce2e1d6")
 		(effects
 			(font
-				(size 1 1)
+				(size 0.85 0.85)
 				(thickness 0.15)
 			)
 		)

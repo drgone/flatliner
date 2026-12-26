@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "9.0.2+dfsg-1"
     },
-    "CreationDate": "2026-12-25T15:57:55-08:00"
+    "CreationDate": "2026-12-25T16:04:40-08:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -64,11 +64,6 @@
     {
       "Path": "flatliner-or-combiner-F_Paste.gtp",
       "FileFunction": "SolderPaste,Top",
-      "FilePolarity": "Positive"
-    },
-    {
-      "Path": "flatliner-or-combiner-B_Paste.gbp",
-      "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
