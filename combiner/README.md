@@ -14,11 +14,11 @@ The board outline is 94.0 × 88.0 mm. Four M3 corner holes mount the board. The 
 
 The jumper block selects the mode. CHAIN is the top row (JP5, JP1, JP2). LATCH is the bottom row (JP6, JP3, JP4). Connect each input INH wire to the matching Flatliner INH pin. The INH pin turns the Flatliner off while INH is high.
 
-- **Parallel (all jumpers off).** Every connected pack stays awake and feeds the outputs through the pack OR path. You can remove or connect any pack without interruption on any rail, because the other packs are already on.
-- **Daisy (CHAIN on, LATCH off).** Priority is 1 > 2 > 3. The active pack holds the lower-priority packs inhibited (asleep). When you remove the active pack, or when the active pack runs down, the next pack in priority wakes up. When you connect a higher-priority pack again, the board switches back to the higher-priority pack automatically.
-- **Latched (CHAIN on, LATCH on).** The order is 1 -> 2 -> 3. The pack that is running stays latched on. If you connect a higher-priority pack again, the board does not switch back to the higher-priority pack. Inhibit only flows forward (1 -> 2 -> 3). A fresh pack in slot 1 turns on immediately and runs with the latched pack.
-- **6-pack stacking.** Wire CHAIN OUT of the first board to CHAIN IN of the second board. The two boards then operate as one chain of six packs, in the order A1, A2, A3, B1, B2, B3.
-- **5 V supercap hold-up caveat.** In the daisy and latched modes, the backup pack is asleep until the active pack drops. There is a short gap at handoff. C10/C14 bridge the handoff gap on 5V_OUT only. 12V, 9V, 3.3V and VBAT have no hold-up. 12V, 9V, 3.3V and VBAT can dip if you unplug the active pack while the backup pack is still asleep. In parallel mode, every pack is already awake, so there is no gap.
+- **Parallel (all jumpers off).** Every connected pack stays awake. Each pack feeds the outputs through the pack OR path. You can remove or connect any pack with no interruption on any rail.
+- **Daisy (CHAIN on, LATCH off).** Priority is 1 > 2 > 3. The active pack holds the lower-priority packs inhibited (asleep). When you remove the active pack, or when the active pack runs down, the next pack in priority wakes up. When you connect a higher-priority pack again, the board switches back to that pack.
+- **Latched (CHAIN on, LATCH on).** The order is 1 -> 2 -> 3. The pack that is running stays latched on. If you connect a higher-priority pack again, the board does not switch back. Inhibit only flows forward (1 -> 2 -> 3). A fresh pack in slot 1 turns on immediately and runs with the latched pack.
+- **6-pack stacking.** Wire CHAIN OUT of the first board to CHAIN IN of the second board. The two boards then operate as one chain of six packs. The order is A1, A2, A3, B1, B2, B3.
+- **Hold-up caveat.** In the daisy and latched modes, the backup pack is asleep until the active pack drops. There is a short gap at handoff. C10 bridges the handoff gap on 5V_OUT and 3V3_OUT. U14 and U13 make the 3.3 V hold-up from 5V_OUT. 12V, 9V, and VBAT have no hold-up. Those rails can dip if you unplug the active pack while the backup pack is still asleep. In parallel mode, every pack is already awake, so there is no gap.
 - **Hot-swap rule.** Do not unplug a pack if its input LED is the only one lit.
 
 ## Input LEDs and LED EN
@@ -39,13 +39,14 @@ Illustrated assembly sheet: parts, power and INH wiring, jumper modes, 6-pack st
 - [Page 3](docs/assembly/page3.png): step 4 the 6-pack stack, step 5 hot-swap ([SVG](docs/assembly/page3.svg))
 - [Page 4](docs/assembly/page4.png): step 6 logic sequence per mode, and the 6-pack A1 to B3 order ([SVG](docs/assembly/page4.svg))
 
-The sheet is drawn from the current 94.0 × 88.0 mm layout, including the U12 eFuse and the D14/D15 TVS clamps. To rebuild the sheet, copy the current board into `docs/assembly/generator/src/`. Then run [docs/assembly/generator](docs/assembly/generator/README.md).
+The sheet is drawn from the 94.0 × 88.0 mm layout, including the U12 eFuse and the D14/D15 TVS clamps. To rebuild the sheet, copy the current board into `docs/assembly/generator/src/`. Then run [docs/assembly/generator](docs/assembly/generator/README.md).
 
 ## Protection and files
 
-- Two 1 F supercapacitors bridge switchover on `5V_OUT` only.
-- An eFuse limits short-circuit discharge from the supercapacitors.
+- One Eaton `PHV-5R4H505-R` supercapacitor (`C10`, 5 F, 5.4 V) holds up `5V_OUT` and `3V3_OUT`.
+- An eFuse limits short-circuit discharge from the supercapacitor.
 - TVS clamps protect `5V_OUT` and `3V3_OUT` from overvoltage.
-- PCBWay $29 tier counts at 6 boards: 92 fitted parts/board (86 SMD + 6 THT headers; 552 total < 600), 12 THT joints/board (72 total < 100).
+- Do not reflow-solder `C10`. Wave-solder or hand-solder `C10`.
+- PCBWay $29 tier counts at 6 boards: 97 fitted parts/board (90 SMD + 7 THT; 582 total < 600), 14 THT joints/board (84 total ≤ 100).
 
 See [docs/DESIGN_NOTES.md](docs/DESIGN_NOTES.md) for the hold-up and safety calculations. See [fab-files/](fab-files/) for the Gerbers, BOM, and CPL.
