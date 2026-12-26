@@ -7,8 +7,8 @@ The board outline is 94.0 × 88.0 mm. Four M3 corner holes mount the board. The 
 ![Assembled COMBINER Rev 1.0 board](renders/combiner-3d-iso.png)
 
 | Top | Bottom |
-|---|---|
-| ![COMBINER Rev 1.0 top](renders/combiner-3d-top.png) | ![COMBINER Rev 1.0 bottom](renders/combiner-3d-bottom.png) |
+|:---:|:---:|
+| <img src="renders/combiner-3d-top.png" alt="COMBINER Rev 1.0 top" width="420" /> | <img src="renders/combiner-3d-bottom.png" alt="COMBINER Rev 1.0 bottom" width="420" /> |
 
 ## Operating modes
 
