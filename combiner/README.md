@@ -4,11 +4,11 @@ Lobetek COMBINER Rev 1.0 is a per-rail OR combiner for up to three Flatliner Rev
 
 The board outline is 94.0 × 88.0 mm. Four M3 corner holes mount the board. The hole spacing is 85.0 × 79.0 mm.
 
-![Assembled COMBINER Rev 1.0 board](renders/combiner-3d-top.png)
+![Assembled COMBINER Rev 1.0 board](renders/combiner-3d-iso.png)
 
 | Top | Bottom |
 |---|---|
-| ![COMBINER Rev 1.0 PCB top](renders/combiner-top.png) | ![COMBINER Rev 1.0 PCB bottom](renders/combiner-bottom.png) |
+| ![COMBINER Rev 1.0 top](renders/combiner-3d-top.png) | ![COMBINER Rev 1.0 bottom](renders/combiner-3d-bottom.png) |
 
 ## Operating modes
 
